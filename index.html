@@ -13,15 +13,16 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="site.webmanifest">
 
-<!-- Link preview (Facebook, Messenger, WhatsApp, Instagram DMs).
-     The photo is served from the GitHub repo, so it works even before the Vercel address is known.
-     After deploying you can switch to https://YOUR-DOMAIN/og.jpg and add <meta property="og:url" content="https://YOUR-DOMAIN/">. -->
+<!-- Link preview (Facebook, Messenger, WhatsApp, Instagram DMs). Full addresses on the live domain.
+     If you ever change the domain, update og:url, og:image, og:image:secure_url, twitter:image and the canonical link. -->
+<link rel="canonical" href="https://christmasworkshop.vercel.app/">
+<meta property="og:url" content="https://christmasworkshop.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Shvoov eco deco">
 <meta property="og:title" content="Upcyclingowe woreczki na prezenty · 13.12 🎁">
 <meta property="og:description" content="Nie marnuj pieniędzy na papier – zapakuj prezenty w upcyclingowy woreczek. Niedziela 13.12, 18:00–20:00, Stary Mokotów · 119 zł · maks. 6 osób.">
-<meta property="og:image" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
-<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
+<meta property="og:image" content="https://christmasworkshop.vercel.app/og.jpg">
+<meta property="og:image:secure_url" content="https://christmasworkshop.vercel.app/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Upcyclingowe woreczki na prezenty · 13.12">
 <meta name="twitter:description" content="Nie marnuj pieniędzy na papier – zapakuj prezenty w upcyclingowy woreczek. 13.12 · Stary Mokotów · 119 zł.">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
+<meta name="twitter:image" content="https://christmasworkshop.vercel.app/og.jpg">
 
 <script type="application/ld+json">
 {
@@ -60,6 +61,8 @@
         ((navigator.language || "pl").toLowerCase().indexOf("pl") === 0 ? "pl" : "en");
       seen = !!sessionStorage.getItem("woreczki-intro");
     } catch (e) {}
+    // shareable language links: …/#en or …/#pl
+    if (location.hash === "#en" || location.hash === "#pl") lang = location.hash.slice(1);
     if (location.hash === "#bez-intro") seen = true;
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) seen = true;
     d.lang = lang;
@@ -246,6 +249,12 @@
   .intro-meta { font-family: var(--mono); font-size: .8rem; color: var(--cotton-dim); letter-spacing: .06em; opacity: 0; }
   .intro-skip { position: absolute; z-index: 3; top: calc(env(safe-area-inset-top, 0px) + 14px); right: max(16px, env(safe-area-inset-right, 0px)); font: 600 .78rem/1 var(--mono); letter-spacing: .08em; color: var(--cotton-dim); background: rgba(15,24,48,.4); border: 1.5px dashed var(--seam); border-radius: 999px; padding: 9px 14px; cursor: pointer; }
   .intro-skip:hover { color: var(--cotton); border-color: var(--cotton-dim); }
+  .intro-lang { position: absolute; z-index: 3; top: calc(env(safe-area-inset-top, 0px) + 14px); left: max(16px, env(safe-area-inset-left, 0px)); background: rgba(15,24,48,.45); border-color: var(--cotton-dim); }
+  .intro-lang button { font-size: .85rem; padding: 9px 14px; }
+  .intro.leave .intro-lang { opacity: 0; transition: opacity .2s; }
+  /* after a language switch, show the newly visible text in its final state instead of replaying it */
+  .intro.lang-switched .intro-title .w { animation: none; opacity: 1; transform: none; }
+  .intro.lang-switched .intro-title .strike path { animation: none; stroke-dashoffset: 0; }
 
   /* stage parts */
   .stage .gift-drop, .stage .half, .stage .scissors, .stage .pouch-pop, .stage .bow, .stage .spark { transform-box: fill-box; transform-origin: center; }
@@ -751,6 +760,10 @@
 <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
   <div class="panel l"></div>
   <div class="panel r"></div>
+  <div class="lang intro-lang" role="group" aria-label="Język / Language">
+    <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
   <button class="intro-skip" type="button" data-enter><span class="pl">Pomiń</span><span class="en">Skip</span> ✕</button>
 
   <div class="intro-inner">
@@ -1245,14 +1258,21 @@
   const t = (pl, en) => (lang === "pl" ? pl : en);
 
   /* ---------- language ---------- */
+  function syncLangButtons() { $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang))); }
   function setLang(l) {
+    if (l === lang) return;
     lang = l; root.lang = l;
     try { localStorage.setItem("woreczki-lang", l); } catch (e) {}
-    $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
+    syncLangButtons();
+    const intro = document.getElementById("intro");
+    if (intro) { intro.classList.add("lang-switched"); if (typeof onIntroLang === "function") onIntroLang(); }
     tapeW = 0;
     renderText();
   }
+  let onIntroLang = null;
+  syncLangButtons();
   $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+  addEventListener("hashchange", () => { if (location.hash === "#en" || location.hash === "#pl") setLang(location.hash.slice(1)); });
 
   /* ---------- form link ---------- */
   $$("[data-form]").forEach(a => {
@@ -1694,9 +1714,12 @@
         burst(st.left + st.width / 2, st.top + st.height * .45, 60, 1.25);
       }, 2350);
       setTimeout(() => { const b = $("#intro-enter"); if (b && !left) b.focus({ preventScroll: true }); }, 3700);
-      // nobody has to wait: the intro opens by itself after it has played
-      setTimeout(() => { if (!left) leave(); }, 7500);
+      // nobody has to wait: the intro opens by itself after it has played,
+      // unless the visitor is busy switching the language
+      autoTimer = setTimeout(() => { if (!left) leave(); }, 7500);
     };
+    let autoTimer = 0;
+    onIntroLang = () => { clearTimeout(autoTimer); };
     (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]) : Promise.resolve()).then(go);
     $$("[data-enter]", intro).forEach(b => b.addEventListener("click", leave));
     addEventListener("keydown", e => { if (!left && (e.key === "Escape" || e.key === "Enter")) { e.preventDefault(); leave(); } });

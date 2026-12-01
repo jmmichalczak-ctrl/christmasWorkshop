@@ -21,14 +21,14 @@ A static site: one `index.html` plus images. No build step.
 
 ## Link preview photo
 
-The `og:image` tags point at the photo in this GitHub repo
-(`https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg`),
-so the preview works on WhatsApp and Facebook as soon as the site is deployed. The repo must stay public for that.
+Live site: https://christmasworkshop.vercel.app
 
-Optional after deploying: switch those tags to `https://YOUR-DOMAIN/og.jpg` and add
-`<meta property="og:url" content="https://YOUR-DOMAIN/">`.
+The preview tags (`og:url`, `og:image`, `twitter:image`, canonical link) use full addresses on that domain.
+If the domain changes, update them in `index.html`.
 
-Facebook remembers old previews: paste the link into https://developers.facebook.com/tools/debug/ and click **Scrape Again**.
+Facebook and Messenger remember a link's preview from the first time it was shared.
+After any change: open https://developers.facebook.com/tools/debug/, paste the link, click **Debug**, then **Scrape Again**.
+Language links: `https://christmasworkshop.vercel.app/#en` (English) and `/#pl` (Polish).
 
 ## Settings (bottom of `index.html`)
 
