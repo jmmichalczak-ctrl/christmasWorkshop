@@ -1,0 +1,1713 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Upcyclingowe woreczki na prezenty · 13.12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Nie marnuj pieniędzy na papier – zapakuj swoje prezenty w upcyclingowy woreczek. Warsztaty szycia z materiałów z drugiego obiegu. Niedziela 13.12, 18:00–20:00, Stary Mokotów. 119 zł, maks. 6 osób.">
+<meta name="theme-color" content="#18253f">
+<!-- Tab icon, iPhone home-screen icon, Android icon -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Link preview (Facebook, Messenger, WhatsApp, Instagram DMs).
+     The photo is served from the GitHub repo, so it works even before the Vercel address is known.
+     After deploying you can switch to https://YOUR-DOMAIN/og.jpg and add <meta property="og:url" content="https://YOUR-DOMAIN/">. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shvoov eco deco">
+<meta property="og:title" content="Upcyclingowe woreczki na prezenty · 13.12 🎁">
+<meta property="og:description" content="Nie marnuj pieniędzy na papier – zapakuj prezenty w upcyclingowy woreczek. Niedziela 13.12, 18:00–20:00, Stary Mokotów · 119 zł · maks. 6 osób.">
+<meta property="og:image" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
+<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Patchworkowy woreczek z czerwoną kokardą i napis: Nie marnuj pieniędzy na papier. Warsztaty szycia 13.12, Stary Mokotów, 119 zł.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Upcyclingowe woreczki na prezenty · 13.12">
+<meta name="twitter:description" content="Nie marnuj pieniędzy na papier – zapakuj prezenty w upcyclingowy woreczek. 13.12 · Stary Mokotów · 119 zł.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/jmmichalczak-ctrl/christmasWorkshop/main/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Upcyclingowe woreczki na prezenty – warsztaty szycia",
+  "description": "Warsztaty szycia upcyclingowych woreczków na prezenty świąteczne z materiałów z drugiego obiegu. Dla osób, które nie umieją szyć, i dla tych, które szyją na maszynie.",
+  "startDate": "2026-12-13T18:00:00+01:00",
+  "endDate": "2026-12-13T20:00:00+01:00",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "maximumAttendeeCapacity": 6,
+  "location": { "@type": "Place", "name": "Shvoov eco deco", "address": { "@type": "PostalAddress", "addressLocality": "Warszawa", "addressRegion": "Stary Mokotów", "addressCountry": "PL" } },
+  "offers": { "@type": "Offer", "price": "119", "priceCurrency": "PLN", "availability": "https://schema.org/InStock" },
+  "organizer": { "@type": "Organization", "name": "Shvoov eco deco" }
+}
+</script>
+
+<script>
+  // Runs before paint: JS-only styles, language, and whether the intro plays.
+  (function () {
+    var d = document.documentElement, lang = "pl", seen = false;
+    d.classList.add("js");
+    try {
+      lang = localStorage.getItem("woreczki-lang") ||
+        ((navigator.language || "pl").toLowerCase().indexOf("pl") === 0 ? "pl" : "en");
+      seen = !!sessionStorage.getItem("woreczki-intro");
+    } catch (e) {}
+    if (location.hash === "#bez-intro") seen = true;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) seen = true;
+    d.lang = lang;
+    d.classList.add(seen ? "intro-seen" : "intro-open");
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+
+<style>
+  /* Layout: denim ground, one centred column of "sewn-on" sections; every hanging thing (tags, pouches) swings with scroll speed. Single dark look on purpose. */
+  :root {
+    --denim: #18253f;
+    --denim-2: #1f3052;
+    --denim-3: #2a3e66;
+    --seam: #3a5281;
+    --cotton: #f3f1ec;
+    --cotton-dim: #b9c4da;
+    --red: #e5483d;
+    --red-deep: #b9342b;
+    --mustard: #f3b63f;
+    --mint: #79d2b8;
+    --pink: #f59bbf;
+    --pine: #2e8a62;
+    --ink: #0f1830;
+
+    --display: "Bricolage Grotesque", "Avenir Next Condensed", "Arial Narrow", system-ui, sans-serif;
+    --hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+    --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+    --ease-out: cubic-bezier(.2, .8, .2, 1);
+    --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { background: var(--denim); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html.intro-open { overflow: hidden; }
+  body {
+    margin: 0;
+    color: var(--cotton);
+    font-family: var(--display);
+    font-size: 18px;
+    line-height: 1.55;
+    font-variation-settings: "opsz" 14;
+    overflow-x: clip;
+    background-color: var(--denim);
+    background-image:
+      repeating-linear-gradient(135deg, rgba(255,255,255,.028) 0 1px, transparent 1px 4px),
+      repeating-linear-gradient(45deg, rgba(0,0,0,.09) 0 1px, transparent 1px 7px),
+      radial-gradient(120% 80% at 50% -10%, #24396a 0%, transparent 60%);
+  }
+  html[lang="pl"] .en, html[lang="en"] .pl { display: none !important; }
+  img, svg { max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px dashed var(--mustard); outline-offset: 4px; border-radius: 6px; }
+  ::selection { background: var(--mustard); color: var(--ink); }
+
+  .wrap {
+    width: 100%;
+    max-width: calc(1160px + 2 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-inline: auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- shared type ---------- */
+  h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; font-variation-settings: "opsz" 96; }
+  h2 { font-size: clamp(2.1rem, 5.6vw, 4rem); line-height: .98; }
+  h3 { font-size: clamp(1.35rem, 2.4vw, 1.7rem); line-height: 1.1; font-weight: 700; }
+  p { margin: 0; }
+  .kicker { font-family: var(--mono); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--mustard); display: inline-flex; align-items: center; gap: .6em; }
+  .kicker::before { content: ""; width: 26px; border-top: 2px dashed currentColor; }
+  .hand { font-family: var(--hand); font-weight: 700; color: var(--mustard); line-height: 1.05; }
+  .lead { font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--cotton-dim); max-width: 58ch; }
+  .ph { display: inline-block; font-family: var(--mono); font-size: .82em; color: var(--ink); background: var(--mustard); padding: .05em .45em; border-radius: 4px; outline: 1px dashed var(--ink); outline-offset: -3px; }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    --bg: var(--red); --fg: var(--cotton);
+    position: relative; display: inline-flex; align-items: center; gap: .6em;
+    font: 700 1.05rem/1 var(--display); letter-spacing: .01em; text-decoration: none;
+    color: var(--fg); background: var(--bg);
+    padding: 1rem 1.5rem; border: 0; border-radius: 999px; cursor: pointer;
+    box-shadow: 0 6px 0 var(--red-deep), 0 14px 30px rgba(0,0,0,.35);
+    transition: transform .25s var(--ease-spring), box-shadow .25s var(--ease-out), background .2s;
+    isolation: isolate;
+  }
+  .btn::after {
+    content: ""; position: absolute; inset: 5px; border-radius: inherit;
+    border: 1.5px dashed rgba(243,241,236,.7); pointer-events: none;
+  }
+  .btn { --mx: 0px; --my: 0px; transform: translate(var(--mx), var(--my)); }
+  .btn:hover { transform: translate(var(--mx), calc(var(--my) - 3px)) rotate(-1deg); box-shadow: 0 9px 0 var(--red-deep), 0 18px 36px rgba(0,0,0,.4); }
+  .btn:active { transform: translate(var(--mx), calc(var(--my) + 3px)); box-shadow: 0 2px 0 var(--red-deep), 0 8px 18px rgba(0,0,0,.35); }
+  .btn.big { overflow: hidden; }
+  .btn.big::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.38) 50%, transparent 65%); transform: translateX(-130%); animation: shine 4.8s 2.4s ease-in-out infinite; pointer-events: none; }
+  @keyframes shine { 0%, 72% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+  .btn .arrow { display: inline-block; transition: transform .3s var(--ease-spring); }
+  .btn:hover .arrow { transform: translateX(4px) rotate(-8deg); }
+  .btn.ghost { --bg: transparent; box-shadow: none; border: 2px solid var(--cotton-dim); }
+  .btn.ghost::after { display: none; }
+  .btn.ghost:hover { border-color: var(--cotton); box-shadow: none; }
+  .btn.mustard { --bg: var(--mustard); --fg: var(--ink); box-shadow: 0 6px 0 #b9831f, 0 14px 30px rgba(0,0,0,.35); }
+  .btn.mustard::after { border-color: rgba(15,24,48,.55); }
+  .btn[aria-disabled="true"] { cursor: not-allowed; }
+  .btn.big { font-size: 1.2rem; padding: 1.15rem 1.9rem; }
+  .form-ph { display: block; margin-top: .7rem; font-size: .85rem; color: var(--cotton-dim); }
+
+  /* ---------- reveal ---------- */
+  .rv { transition: opacity .8s var(--ease-out) calc(var(--d, 0) * 90ms), transform .9s var(--ease-out) calc(var(--d, 0) * 90ms); }
+  .rv.pre { opacity: 0; transform: translateY(34px) rotate(var(--rot, 0deg)); }
+  .btn.rv { transition: opacity .8s var(--ease-out) calc(var(--d, 0) * 90ms), transform .3s var(--ease-spring), box-shadow .25s var(--ease-out); }
+  html.hero-wait .hero .rv { opacity: 0; transform: translateY(30px); animation: failsafe-show 0s 15s forwards; }
+  @keyframes failsafe-show { to { opacity: 1; transform: none; } }
+
+  /* ---------- canvas (snow, confetti, thread cursor) ---------- */
+  #fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 45; }
+  html.intro-open #fx { z-index: 130; }
+
+  /* ---------- scroll thread ---------- */
+  .progress { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; height: 4px; width: 100%; z-index: 70; pointer-events: none; }
+  .progress i {
+    display: block; height: 100%; width: calc(var(--p, 0) * 100%);
+    background: repeating-linear-gradient(90deg, var(--red) 0 10px, transparent 10px 16px);
+    position: relative;
+  }
+  .progress i::after { content: ""; position: absolute; right: -14px; top: -3px; width: 18px; height: 10px; background: linear-gradient(90deg, #cfd6e4, #fff); clip-path: polygon(0 35%, 85% 0, 100% 50%, 85% 100%, 0 65%); }
+
+  /* ---------- header ---------- */
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 61; background: var(--denim); }
+  .top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 60; transition: background .3s, box-shadow .3s; }
+  .top.scrolled { background: rgba(24,37,63,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 10px 30px rgba(0,0,0,.25); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: .01em; }
+  .brand svg { width: 34px; height: 34px; transition: transform .4s var(--ease-spring); }
+  .brand:hover svg { transform: rotate(-12deg) scale(1.08); }
+  .top-right { display: flex; align-items: center; gap: 10px; }
+  .lang { display: flex; border: 1.5px dashed var(--seam); border-radius: 999px; padding: 3px; }
+  .lang button { font: 600 .78rem/1 var(--mono); letter-spacing: .08em; color: var(--cotton-dim); background: none; border: 0; padding: 7px 10px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s; }
+  .lang button[aria-pressed="true"] { background: var(--cotton); color: var(--ink); }
+  .top .btn { padding: .65rem 1.05rem; font-size: .92rem; box-shadow: 0 4px 0 var(--red-deep); opacity: 0; transform: translateY(-8px); pointer-events: none; transition: opacity .3s, transform .3s var(--ease-spring); }
+  .top .btn::after { inset: 4px; }
+  .top.show-cta .btn { opacity: 1; transform: none; pointer-events: auto; }
+  @media (max-width: 560px) { .top .btn { display: none; } .brand span { font-size: .95rem; } }
+
+  /* ================= INTRO ================= */
+  .intro { display: none; }
+  html.js.intro-open .intro {
+    position: fixed; inset: 0; z-index: 120; display: grid; place-items: center;
+    padding: calc(env(safe-area-inset-top, 0px) + 20px) max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 20px) max(16px, env(safe-area-inset-left, 0px));
+    overflow: hidden;
+    animation: intro-failsafe 0s 16s forwards;
+  }
+  html.js.intro-open .intro.ready { animation: none; }
+  @keyframes intro-failsafe { to { visibility: hidden; pointer-events: none; } }
+  .intro .panel {
+    position: absolute; top: 0; bottom: 0; width: 50.4%;
+    background-color: var(--denim);
+    background-image:
+      repeating-linear-gradient(135deg, rgba(255,255,255,.03) 0 1px, transparent 1px 4px),
+      repeating-linear-gradient(45deg, rgba(0,0,0,.1) 0 1px, transparent 1px 7px),
+      radial-gradient(90% 70% at 50% 40%, #27407a 0%, transparent 70%);
+    background-size: auto, auto, 200% 100%;
+  }
+  .intro .panel.l { left: 0; background-position: 0 0, 0 0, 0 0; }
+  .intro .panel.r { right: 0; background-position: 0 0, 0 0, 100% 0; }
+  .intro .panel.l::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; border-right: 2px dashed rgba(243,241,236,.0); transition: border-color .3s; }
+  .intro.leave .panel.l::after { border-right-color: rgba(243,241,236,.5); }
+  .intro-inner { position: relative; z-index: 2; width: min(760px, 100%); display: grid; justify-items: center; text-align: center; gap: 10px; }
+  .stage { width: min(380px, 78vw); height: auto; overflow: visible; }
+  .intro-kicker { font-family: var(--mono); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--mustard); opacity: 0; }
+  .intro-title { font-size: clamp(2.3rem, 7.4vw, 4.9rem); line-height: .95; letter-spacing: -.03em; }
+  .intro-title .w { display: inline-block; opacity: 0; transform: translateY(.5em) rotate(4deg); }
+  .intro-title .strike-wrap, .hero-title .strike-wrap { position: relative; display: inline-block; }
+  .strike { position: absolute; left: -4%; width: 108%; top: 38%; height: .5em; overflow: visible; pointer-events: none; }
+  .strike path { fill: none; stroke: var(--red); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .intro-hand { font-size: clamp(1.7rem, 4.6vw, 2.8rem); clip-path: inset(0 100% 0 0); }
+  .intro-actions { display: flex; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 10px; opacity: 0; transform: translateY(10px); }
+  .intro-meta { font-family: var(--mono); font-size: .8rem; color: var(--cotton-dim); letter-spacing: .06em; opacity: 0; }
+  .intro-skip { position: absolute; z-index: 3; top: calc(env(safe-area-inset-top, 0px) + 14px); right: max(16px, env(safe-area-inset-right, 0px)); font: 600 .78rem/1 var(--mono); letter-spacing: .08em; color: var(--cotton-dim); background: rgba(15,24,48,.4); border: 1.5px dashed var(--seam); border-radius: 999px; padding: 9px 14px; cursor: pointer; }
+  .intro-skip:hover { color: var(--cotton); border-color: var(--cotton-dim); }
+
+  /* stage parts */
+  .stage .gift-drop, .stage .half, .stage .scissors, .stage .pouch-pop, .stage .bow, .stage .spark { transform-box: fill-box; transform-origin: center; }
+  .stage .gift-drop { transform: translateY(-260px); }
+  .stage .scissors { opacity: 0; }
+  .stage .cutline { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .stage .pouch-pop { transform: translateY(40px) scale(.3); opacity: 0; transform-origin: 50% 100%; }
+  .stage .stitch-mask { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .stage .bow { transform: scale(0) rotate(-90deg); }
+  .stage .spark { transform: scale(0); }
+
+  .intro.play .intro-kicker { animation: fade .6s .15s forwards; }
+  .intro.play .stage .gift-drop { animation: drop .8s .25s var(--ease-spring) forwards; }
+  .intro.play .stage .scissors { animation: cut-path 1s 1.05s cubic-bezier(.5,0,.5,1) forwards; }
+  .stage .blade-a { transform-box: fill-box; transform-origin: 86% 35.5%; }
+  .stage .blade-b { transform-box: fill-box; transform-origin: 13.6% 35.5%; }
+  .intro.play .stage .blade-a { animation: snip .18s 1.05s 5 alternate ease-in-out; }
+  .intro.play .stage .blade-b { animation: snip-b .18s 1.05s 5 alternate ease-in-out; }
+  .intro.play .stage .cutline { animation: draw .95s 1.08s cubic-bezier(.5,0,.5,1) forwards, fade-out .25s 2.05s forwards; }
+  @keyframes fade-out { to { opacity: 0; } }
+  .intro.play .stage .half.l { animation: fall-l 1s 2.05s cubic-bezier(.5,0,.75,0) forwards; }
+  .intro.play .stage .half.r { animation: fall-r 1s 2.05s cubic-bezier(.5,0,.75,0) forwards; }
+  .intro.play .stage .pouch-pop { animation: pop .9s 2.25s var(--ease-spring) forwards; }
+  .intro.play .stage .stitch-mask { animation: draw 1.1s 2.55s ease-out forwards; }
+  .intro.play .stage .bow { animation: bow-in .7s 3s var(--ease-spring) forwards; }
+  .intro.play .stage .spark { animation: spark 1.2s var(--sd, 2.6s) ease-out infinite; }
+  .intro.play .intro-title .w { animation: word .7s var(--wd, .5s) var(--ease-spring) forwards; }
+  .intro.play .intro-title .strike path { animation: draw .55s 2.2s ease-out forwards; }
+  .intro.play .intro-hand { animation: write 1.3s 2.9s steps(28, end) forwards; }
+  .intro.play .intro-actions { animation: up .6s 3.6s var(--ease-out) forwards; }
+  .intro.play .intro-meta { animation: fade .6s 3.9s forwards; }
+
+  .intro.leave .intro-inner { animation: inner-out .45s var(--ease-out) forwards; }
+  .intro.leave .intro-skip { opacity: 0; transition: opacity .2s; }
+  .intro.leave .panel.l { animation: slide-l 1s .35s cubic-bezier(.76,0,.24,1) forwards; }
+  .intro.leave .panel.r { animation: slide-r 1s .35s cubic-bezier(.76,0,.24,1) forwards; }
+
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes up { to { opacity: 1; transform: none; } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes drop { 0% { transform: translateY(-260px) rotate(-8deg); } 70% { transform: translateY(0) rotate(2deg); } 100% { transform: none; } }
+  @keyframes cut-path { 0% { opacity: 0; transform: translate(0, -70px); } 10% { opacity: 1; } 88% { opacity: 1; transform: translate(0, 215px); } 100% { opacity: 0; transform: translate(0, 240px); } }
+  @keyframes snip { to { transform: rotate(-14deg); } }
+  @keyframes snip-b { to { transform: rotate(14deg); } }
+  @keyframes fall-l { to { transform: translate(-150px, 180px) rotate(-34deg); opacity: 0; } }
+  @keyframes fall-r { to { transform: translate(150px, 170px) rotate(30deg); opacity: 0; } }
+  @keyframes pop { 0% { transform: translateY(40px) scale(.3); opacity: 0; } 40% { opacity: 1; } 100% { transform: none; opacity: 1; } }
+  @keyframes bow-in { to { transform: none; } }
+  @keyframes spark { 0% { transform: scale(0) rotate(0); opacity: 1; } 35% { transform: scale(1) rotate(45deg); opacity: 1; } 70%, 100% { transform: scale(0) rotate(90deg); opacity: 0; } }
+  @keyframes word { to { opacity: 1; transform: none; } }
+  @keyframes write { to { clip-path: inset(0 0 0 0); } }
+  @keyframes inner-out { to { opacity: 0; transform: scale(.94) translateY(-10px); } }
+  @keyframes slide-l { to { transform: translateX(-102%) rotate(-2deg); } }
+  @keyframes slide-r { to { transform: translateX(102%) rotate(2deg); } }
+
+  /* ================= HERO ================= */
+  .hero { position: relative; padding-block: clamp(20px, 3.5vw, 48px) clamp(40px, 7vw, 90px); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+  .hero-copy { min-width: 0; display: grid; gap: 18px; justify-items: start; }
+  .hero-title { font-size: clamp(2.9rem, 6.6vw, 5.6rem); line-height: .9; letter-spacing: -.035em; }
+  @media (max-height: 820px) and (min-width: 901px) { .hero-title { font-size: clamp(2.9rem, 5.6vw, 4.8rem); } .hero-hand { font-size: 2.3rem; } }
+  .hero-title .strike path { stroke-width: 6; }
+  .hero.in .hero-title .strike path { animation: draw .6s 1s ease-out forwards; }
+  .hero-hand { font-size: clamp(1.8rem, 4.2vw, 2.9rem); max-width: 26ch; margin-top: -6px; }
+  .hero.in .hero-hand { clip-path: inset(0 100% 0 0); animation: write 1.4s 1.3s steps(30, end) forwards; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .labels { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .label {
+    position: relative; font: 600 .82rem/1 var(--mono); letter-spacing: .04em;
+    padding: .7em 1.05em; color: var(--ink); background: var(--cotton);
+    clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%);
+    transition: transform .3s var(--ease-spring);
+  }
+  .label::after { content: ""; position: absolute; inset: 4px 10px; border: 1px dashed rgba(15,24,48,.35); pointer-events: none; }
+  .label:nth-child(2) { background: var(--mustard); }
+  .label:nth-child(3) { background: var(--mint); }
+  .label:nth-child(4) { background: var(--pink); }
+  .label:nth-child(5) { background: var(--cotton); }
+  .label:hover { transform: translateY(-3px) rotate(-2deg); }
+  .label b { font-weight: 600; }
+
+  .hero-art { position: relative; min-width: 0; aspect-ratio: 1 / 1.05; max-width: 520px; width: 100%; justify-self: center; }
+  .hero-art .layer { position: absolute; transition: transform .5s var(--ease-out); will-change: transform; }
+  .hero-art .pouch-wrap { inset: 10% 8% 0 8%; cursor: pointer; }
+  .hero-art .pouch-wrap svg { width: 100%; height: 100%; overflow: visible; }
+  .hero-art .pouch-btn { all: unset; position: absolute; inset: 0; cursor: pointer; border-radius: 40%; }
+  .hero-art .pouch-btn:focus-visible { outline: 2px dashed var(--mustard); outline-offset: 6px; }
+  .pouch-body-g { transform-box: fill-box; transform-origin: 50% 100%; }
+  .hero-art svg.wiggle .pouch-body-g { animation: wiggle .8s var(--ease-spring); }
+  @keyframes wiggle { 0% { transform: scale(1); } 20% { transform: scale(1.08, .9) rotate(-3deg); } 45% { transform: scale(.94, 1.08) rotate(3deg); } 70% { transform: scale(1.03, .97) rotate(-1deg); } 100% { transform: none; } }
+  .hero-art .bow-g { transform-box: fill-box; transform-origin: 50% 40%; }
+  .hero-art svg.wiggle .bow-g { animation: retie .8s var(--ease-spring); }
+  @keyframes retie { 0% { transform: scale(1) rotate(0); } 35% { transform: scale(.4) rotate(-120deg); } 100% { transform: none; } }
+  .hero-art .idle .pouch-body-g { animation: breathe 5s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: scale(1.015, .985); } }
+  .tag-hang { position: absolute; right: -3%; top: 24%; width: 30%; transform-origin: 50% 0; }
+  .tag-hang svg { width: 100%; overflow: visible; }
+  .float { animation: floaty 6s ease-in-out infinite; }
+  @keyframes floaty { 50% { translate: 0 -12px; } }
+  .chip-patch { width: 56px; height: 56px; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,.3); }
+  .chip-patch::after { content: ""; position: absolute; inset: 5px; border: 1.5px dashed rgba(243,241,236,.75); border-radius: 6px; }
+  .p-gingham { background-color: var(--cotton); background-image: linear-gradient(90deg, rgba(229,72,61,.5) 50%, transparent 50%), linear-gradient(rgba(229,72,61,.5) 50%, transparent 50%); background-size: 12px 12px; }
+  .p-dots { background-color: var(--mustard); background-image: radial-gradient(var(--denim) 2px, transparent 2.5px); background-size: 12px 12px; }
+  .p-stripe { background: repeating-linear-gradient(45deg, var(--mint) 0 6px, #5cb69c 6px 12px); }
+  .p-floral { background-color: var(--pink); background-image: radial-gradient(circle at 50% 50%, var(--mustard) 2px, transparent 2.5px), radial-gradient(circle at 50% 50%, rgba(243,241,236,.9) 5px, transparent 5.5px); background-size: 18px 18px; background-position: 0 0, 0 0; }
+  .p-cord { background: repeating-linear-gradient(90deg, var(--pine) 0 4px, #3a9c71 4px 7px); }
+  .button-dot { width: 30px; height: 30px; border-radius: 50%; background: var(--red); box-shadow: inset 0 -3px 0 rgba(0,0,0,.2), 0 6px 14px rgba(0,0,0,.35); }
+  .button-dot::before { content: ""; position: absolute; inset: 9px; background: radial-gradient(circle, var(--ink) 1.6px, transparent 2px) 0 0 / 6px 6px; border-radius: 50%; }
+
+  /* ================= TAPE MARQUEE ================= */
+  .tape { position: relative; transform: rotate(-2deg); margin-block: 10px 30px; z-index: 2; }
+  .tape-band {
+    background: var(--mustard); color: var(--ink); overflow: hidden; white-space: nowrap;
+    border-block: 2px solid #c88f1f;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    position: relative;
+  }
+  .tape-band::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px;
+    background:
+      repeating-linear-gradient(90deg, rgba(15,24,48,.75) 0 1.5px, transparent 1.5px 10px),
+      repeating-linear-gradient(90deg, rgba(15,24,48,.9) 0 2px, transparent 2px 50px);
+    background-size: auto 7px, auto 14px; background-repeat: repeat-x;
+  }
+  .tape-track { display: inline-flex; gap: 0; padding: 22px 0 12px; will-change: transform; }
+  .tape-track > span { font: 800 clamp(1.1rem, 2.6vw, 1.6rem)/1 var(--display); letter-spacing: -.01em; padding-inline: .9em; display: inline-flex; align-items: center; gap: .9em; }
+  .tape-track > span::after { content: "✂"; font-size: .9em; color: var(--red-deep); }
+  .tape-track .num { font: 600 .7rem/1 var(--mono); letter-spacing: 0; color: rgba(15,24,48,.6); }
+
+  /* ================= SECTIONS ================= */
+  .sec { position: relative; padding-block: clamp(56px, 9vw, 120px); }
+  .sec-head { display: grid; gap: 14px; margin-bottom: clamp(28px, 4vw, 48px); max-width: 760px; }
+  .sec-head.center { margin-inline: auto; text-align: center; justify-items: center; }
+  .seam-div { display: block; width: 100%; height: 40px; overflow: visible; }
+  .seam-div path { fill: none; stroke: var(--seam); stroke-width: 2; stroke-dasharray: 9 7; animation: march 6s linear infinite; }
+  @keyframes march { to { stroke-dashoffset: -160; } }
+
+  /* --- cut reveal (paper vs pouch) --- */
+  .cut { position: relative; border-radius: 26px; overflow: hidden; aspect-ratio: 16 / 8; min-height: 300px; max-width: 100%; box-shadow: 0 24px 60px rgba(0,0,0,.4); user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+  .cut .side { position: absolute; inset: 0; display: grid; place-items: center; }
+  .cut .paper {
+    background-color: #f6f3ee;
+    background-image:
+      radial-gradient(circle, #e8b84a 2.2px, transparent 2.6px),
+      repeating-linear-gradient(45deg, var(--red) 0 16px, #f6f3ee 16px 32px);
+    background-size: 34px 34px, auto;
+  }
+  .cut .fabric { clip-path: inset(0 0 0 var(--cut, 50%)); display: grid; place-items: stretch; grid-template-columns: 1.2fr .8fr 1fr; grid-template-rows: 1fr 1fr; }
+  .cut .fabric > i { position: relative; display: block; }
+  .cut .fabric > i::after { content: ""; position: absolute; inset: 7px; border: 2px dashed rgba(243,241,236,.7); border-radius: 4px; }
+  .cut .fabric > i:nth-child(1) { grid-row: span 2; }
+  .cut .tagline {
+    position: absolute; z-index: 2; bottom: 18px; padding: .55em .9em; border-radius: 10px;
+    font: 700 clamp(.95rem, 2vw, 1.15rem)/1.15 var(--display); background: var(--ink); color: var(--cotton);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+  }
+  .cut .tagline.l { left: 18px; }
+  .cut .tagline.r { right: 18px; background: var(--cotton); color: var(--ink); }
+  .cut .handle { position: absolute; z-index: 3; top: 0; bottom: 0; left: var(--cut, 50%); width: 0; pointer-events: none; }
+  .cut .handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; border-left: 3px dashed var(--ink); filter: drop-shadow(0 0 1px rgba(255,255,255,.7)); }
+  .cut .handle .sc { position: absolute; top: 50%; left: 0; width: 76px; height: 76px; transform: translate(-50%, -50%) rotate(90deg); border-radius: 50%; background: var(--cotton); box-shadow: 0 10px 24px rgba(0,0,0,.4); display: grid; place-items: center; }
+  .cut .handle .sc svg { width: 50px; height: 50px; }
+  .cut.dragging .handle .sc .ba { animation: snip .14s infinite alternate; transform-box: view-box; transform-origin: 50% 50%; }
+  .cut.dragging .handle .sc .bb { animation: snip-b .14s infinite alternate; transform-box: view-box; transform-origin: 50% 50%; }
+  .cut input[type="range"] { position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+  .cut input[type="range"]:focus-visible + .handle .sc { outline: 3px dashed var(--mustard); outline-offset: 4px; }
+  .cut-hint { margin-top: 14px; font-family: var(--hand); font-size: 1.6rem; color: var(--mustard); display: flex; align-items: center; gap: 10px; }
+  .cut-hint svg { width: 60px; height: 30px; }
+  .cut-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 60px); align-items: end; margin-bottom: 34px; }
+
+  /* --- who it's for --- */
+  .who { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 32px); }
+  .card {
+    position: relative; padding: clamp(24px, 3.4vw, 40px); border-radius: 24px; min-width: 0;
+    background: var(--denim-2);
+    box-shadow: 0 16px 40px rgba(0,0,0,.3);
+    display: grid; gap: 14px; align-content: start;
+    transition: opacity .8s var(--ease-out) calc(var(--d, 0) * 90ms), transform .45s var(--ease-spring), background .3s;
+  }
+  .card .stitchbox { position: absolute; inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); pointer-events: none; overflow: visible; }
+  .card .stitchbox rect { fill: none; stroke: rgba(243,241,236,.45); stroke-width: 1.6; stroke-dasharray: 8 6; rx: 16px; transition: stroke .3s; }
+  .card:hover { transform: translateY(-6px) rotate(-.6deg); background: var(--denim-3); }
+  .card:hover .stitchbox rect { stroke: var(--mustard); animation: march 3s linear infinite; }
+  .card .ico { width: 92px; height: 92px; }
+  .card .ico svg { width: 100%; height: 100%; overflow: visible; }
+  .card .big-q { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1; font-weight: 800; }
+  .card .ans { font-family: var(--hand); font-size: clamp(1.9rem, 3.2vw, 2.5rem); color: var(--mustard); line-height: 1.05; }
+  .card.c2 { background: var(--pine); }
+  .card.c2:hover { background: #33986c; }
+  .card.c2 .ans { color: var(--cotton); }
+  .needle-bob { transform-box: fill-box; transform-origin: 50% 0; animation: bob-needle .5s ease-in-out infinite alternate; animation-play-state: paused; }
+  .card:hover .needle-bob, .card.in-view .needle-bob { animation-play-state: running; }
+  @keyframes bob-needle { to { transform: translateY(8px); } }
+  .hand-sew { transform-box: view-box; transform-origin: 46px 46px; animation: sew-around 3.2s linear infinite; animation-play-state: paused; }
+  .card:hover .hand-sew, .card.in-view .hand-sew { animation-play-state: running; }
+  @keyframes sew-around { to { transform: rotate(360deg); } }
+
+  /* --- included / price --- */
+  .incl { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 70px); align-items: center; }
+  .price-hang { position: relative; justify-self: center; width: min(320px, 80%); padding-top: 70px; }
+  .price-hang .string { position: absolute; left: 50%; top: 0; height: 84px; width: 2px; background: var(--cotton-dim); }
+  .price-hang .pin { position: absolute; left: calc(50% - 8px); top: -8px; width: 16px; height: 16px; border-radius: 50%; background: var(--red); box-shadow: 0 3px 6px rgba(0,0,0,.4); }
+  .price-tag { transform-origin: 50% -70px; }
+  .price-tag svg { width: 100%; overflow: visible; filter: drop-shadow(0 18px 30px rgba(0,0,0,.4)); }
+  .incl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .incl-list li {
+    position: relative; display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 16px; align-items: center;
+    padding: 18px 22px; border-radius: 18px; background: rgba(255,255,255,.04);
+    border: 1.5px dashed var(--seam);
+    transition: opacity .8s var(--ease-out) calc(var(--d, 0) * 90ms), transform .5s var(--ease-spring) calc(var(--d, 0) * 60ms), border-color .3s, background .3s;
+  }
+  .incl-list li:hover { transform: translateX(8px); border-color: var(--mustard); background: rgba(255,255,255,.07); }
+  .incl-list .ic { width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; position: relative; }
+  .incl-list .ic svg { width: 34px; height: 34px; }
+  .incl-list .t { font-size: clamp(1.1rem, 1.8vw, 1.3rem); font-weight: 600; line-height: 1.25; }
+  .incl-list .s { display: block; font-size: .9rem; color: var(--cotton-dim); font-weight: 400; margin-top: 2px; }
+
+  /* --- spots: clothesline --- */
+  .spots-top { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: end; }
+  .counter { display: flex; align-items: baseline; gap: 10px; font-variant-numeric: tabular-nums; }
+  .counter .n { font-size: clamp(4.5rem, 12vw, 8rem); font-weight: 800; line-height: .8; letter-spacing: -.05em; color: var(--mustard); display: inline-block; }
+  .counter .n.bump { animation: bump .5s var(--ease-spring); }
+  @keyframes bump { from { transform: scale(1.35) rotate(-6deg); } }
+  .counter .of { font-family: var(--mono); color: var(--cotton-dim); font-size: 1rem; }
+  .hurry { display: inline-flex; align-items: center; gap: .5em; font: 700 1rem/1 var(--display); color: var(--cotton); background: var(--red); padding: .55em 1em; border-radius: 999px; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(229,72,61,.18); } }
+  .line { position: relative; height: 250px; margin-top: 20px; }
+  .line > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .line > svg path { fill: none; stroke: var(--cotton-dim); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .peg { position: absolute; width: clamp(48px, 10vw, 110px); transform: translate(-50%, -6px); }
+  .peg .drop { transform: translateY(-180px); opacity: 0; }
+  .line.hung .peg .drop { animation: hang .9s calc(var(--i) * 120ms) var(--ease-spring) forwards; }
+  @keyframes hang { 0% { transform: translateY(-180px); opacity: 0; } 30% { opacity: 1; } 100% { transform: none; opacity: 1; } }
+  .peg .sw { transform-origin: 50% 0; }
+  .peg .clip { display: block; width: 12px; height: 22px; margin: 0 auto -6px; border-radius: 3px; background: linear-gradient(90deg, #d9b98a, #f0d7ad); box-shadow: 0 2px 4px rgba(0,0,0,.4); position: relative; z-index: 2; }
+  .peg svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .peg .lbl { display: block; text-align: center; margin-top: 4px; font: 600 .7rem/1 var(--mono); letter-spacing: .06em; color: var(--cotton-dim); text-transform: uppercase; }
+  .peg.taken svg { filter: grayscale(1) brightness(.55); }
+  .peg.taken .lbl { color: var(--red); }
+
+  .countdown { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; align-items: center; }
+  .countdown .cd-lbl { font-family: var(--hand); font-size: 1.7rem; color: var(--mustard); margin-right: 6px; }
+  .cd { display: grid; justify-items: center; gap: 6px; min-width: 76px; padding: 12px 10px 10px; border-radius: 14px; background: var(--cotton); color: var(--ink); position: relative; }
+  .cd::after { content: ""; position: absolute; inset: 4px; border: 1px dashed rgba(15,24,48,.35); border-radius: 10px; pointer-events: none; }
+  .cd b { font: 800 2.1rem/1 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -.03em; display: block; }
+  .cd b.flip { animation: flip .45s var(--ease-out); }
+  @keyframes flip { from { transform: translateY(-40%) rotateX(80deg); opacity: 0; } }
+  .cd small { font: 600 .66rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #4b5878; }
+
+  /* --- booking steps --- */
+  .steps { position: relative; display: grid; gap: clamp(22px, 3vw, 34px); padding-left: clamp(54px, 7vw, 84px); }
+  .steps .thread { position: absolute; left: clamp(14px, 2.4vw, 26px); top: 10px; bottom: 10px; width: 24px; height: calc(100% - 20px); overflow: visible; }
+  .steps .thread path { fill: none; stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .steps .thread .base { stroke: var(--seam); stroke-dasharray: 7 7; }
+  .steps .thread .live { stroke: var(--red); stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--sp, 0)); }
+  .step { position: relative; }
+  .step .num {
+    position: absolute; left: calc(-1 * clamp(54px, 7vw, 84px) + clamp(2px, 1.2vw, 12px)); top: 22px;
+    width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+    font: 800 1.2rem/1 var(--display); color: var(--ink); background: var(--cotton);
+    box-shadow: 0 0 0 5px var(--denim), inset 0 -3px 0 rgba(0,0,0,.15);
+    transition: background .4s, transform .4s var(--ease-spring);
+  }
+  .step .num::before { content: ""; position: absolute; inset: 12px; background: radial-gradient(circle, rgba(15,24,48,.4) 1.6px, transparent 2px) 0 0 / 11px 11px; border-radius: 50%; }
+  .step .num span { position: relative; }
+  .step.lit .num { background: var(--mustard); transform: rotate(-12deg) scale(1.08); }
+  .step-card { position: relative; padding: clamp(22px, 3vw, 34px); border-radius: 22px; background: var(--denim-2); box-shadow: 0 16px 40px rgba(0,0,0,.28); display: grid; gap: 14px; min-width: 0; }
+  .step-card .stitchbox { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); pointer-events: none; overflow: visible; }
+  .step-card .stitchbox rect { fill: none; stroke: rgba(243,241,236,.3); stroke-width: 1.5; stroke-dasharray: 8 6; rx: 15px; }
+  .step-card p { color: var(--cotton-dim); max-width: 60ch; }
+  .methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .method {
+    position: relative; display: grid; gap: 4px; align-content: start; text-align: left; text-decoration: none;
+    font: inherit; color: var(--ink); background: var(--cotton); border: 0; border-radius: 16px;
+    padding: 16px 16px 14px; cursor: pointer; min-width: 0;
+    transition: transform .35s var(--ease-spring), box-shadow .3s;
+    box-shadow: 0 5px 0 #c4c8d2;
+  }
+  .method::after { content: ""; position: absolute; inset: 5px; border: 1px dashed rgba(15,24,48,.3); border-radius: 12px; pointer-events: none; }
+  .method:hover { transform: translateY(-4px) rotate(-1deg); box-shadow: 0 9px 0 #c4c8d2; }
+  .method.blik { background: var(--mustard); box-shadow: 0 5px 0 #b9831f; }
+  .method.blik:hover { box-shadow: 0 9px 0 #b9831f; }
+  .m-name { font: 800 1.25rem/1.1 var(--display); }
+  .m-value { font: 600 .9rem/1.3 var(--mono); overflow-wrap: anywhere; }
+  .m-sub { font-size: .85rem; color: #4b5878; }
+  .method.blik .m-sub { color: #5a4512; }
+  .m-act { margin-top: 8px; font: 700 .85rem/1 var(--display); display: inline-flex; align-items: center; gap: 6px; color: var(--red-deep); }
+  .big-price { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .big-price b { font-size: clamp(2.6rem, 6vw, 3.6rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; color: var(--mustard); }
+  .big-price span { color: var(--cotton-dim); }
+  .ref { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: 14px; background: rgba(0,0,0,.18); border-left: 3px solid var(--red); }
+  .ref .lbl { display: block; font: 600 .72rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cotton-dim); margin-bottom: 6px; }
+  .ref code { font: 600 1rem/1.3 var(--mono); }
+  .mini { font: 600 .8rem/1 var(--mono); letter-spacing: .04em; color: var(--cotton); background: none; border: 1.5px dashed var(--cotton-dim); border-radius: 999px; padding: 9px 14px; cursor: pointer; transition: border-color .2s, background .2s; }
+  .mini:hover { border-color: var(--cotton); background: rgba(255,255,255,.06); }
+
+  /* --- FAQ --- */
+  .faq { display: grid; gap: 12px; max-width: 820px; margin-inline: auto; }
+  .faq details { border-radius: 18px; background: rgba(255,255,255,.04); border: 1.5px dashed var(--seam); transition: border-color .3s, background .3s; }
+  .faq details[open] { border-color: var(--mustard); background: rgba(255,255,255,.07); }
+  .faq summary { list-style: none; cursor: pointer; padding: 18px 22px; font-weight: 700; font-size: 1.12rem; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .pm { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--cotton); color: var(--ink); font-weight: 800; transition: transform .4s var(--ease-spring), background .3s; }
+  .faq details[open] summary .pm { transform: rotate(135deg); background: var(--mustard); }
+  .faq .a { padding: 0 22px 20px; color: var(--cotton-dim); max-width: 64ch; }
+  .faq details[open] .a { animation: ans .45s var(--ease-out); }
+  @keyframes ans { from { opacity: 0; transform: translateY(-8px); } }
+
+  /* --- final --- */
+  .final { text-align: center; overflow: hidden; }
+  .final .wrap { display: grid; justify-items: center; gap: 22px; position: relative; }
+  .final h2 { font-size: clamp(2.6rem, 8vw, 6rem); }
+  .final h2 em { font-style: normal; color: var(--mustard); display: inline-block; }
+  .final .pouches { display: flex; gap: clamp(6px, 2vw, 18px); justify-content: center; margin-bottom: 6px; }
+  .final .pouches .mini-p { width: clamp(42px, 8vw, 74px); transform-origin: 50% 100%; animation: hop 2.4s var(--ease-spring) infinite; animation-delay: calc(var(--i) * .16s); }
+  @keyframes hop { 0%, 60%, 100% { transform: none; } 20% { transform: translateY(-14px) rotate(-6deg); } 35% { transform: translateY(0) scale(1.06, .94); } }
+  .final .meta { font-family: var(--mono); color: var(--cotton-dim); font-size: .9rem; letter-spacing: .04em; }
+
+  footer { padding-block: 30px calc(30px + env(safe-area-inset-bottom, 0px)); border-top: 1.5px dashed var(--seam); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: .82rem; color: var(--cotton-dim); }
+
+  /* --- mobile bottom bar --- */
+  .mbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 65;
+    padding: 10px max(14px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px));
+    background: rgba(15,24,48,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-top: 1.5px dashed var(--seam);
+    display: none; align-items: center; justify-content: space-between; gap: 12px;
+    transform: translateY(110%); transition: transform .45s var(--ease-spring);
+  }
+  .mbar.on { transform: none; }
+  .mbar .info { font: 600 .82rem/1.3 var(--mono); color: var(--cotton-dim); }
+  .mbar .info b { color: var(--cotton); font-family: var(--display); font-size: 1.05rem; }
+  .mbar .btn { padding: .8rem 1.15rem; font-size: .95rem; box-shadow: 0 4px 0 var(--red-deep); }
+  @media (max-width: 760px) { .mbar { display: flex; } footer { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); } }
+
+  .toast { position: fixed; left: 50%; bottom: calc(90px + env(safe-area-inset-bottom, 0px)); z-index: 90; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; font: 700 .95rem/1 var(--display); color: var(--ink); background: var(--mustard); padding: 12px 18px; border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.4); transition: opacity .25s, transform .35s var(--ease-spring); }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- live spots pill ---------- */
+  .live { display: inline-flex; align-items: center; gap: .55em; font: 600 .85rem/1 var(--mono); color: var(--cotton); padding: .6em .95em; border-radius: 999px; background: rgba(121,210,184,.12); border: 1px solid rgba(121,210,184,.45); white-space: nowrap; }
+  .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); animation: ping 1.8s ease-out infinite; }
+  .live.low { background: rgba(229,72,61,.16); border-color: rgba(229,72,61,.55); }
+  .live.low i { background: var(--red); animation-name: ping-red; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(121,210,184,.7); } 70%, 100% { box-shadow: 0 0 0 9px rgba(121,210,184,0); } }
+  @keyframes ping-red { 0% { box-shadow: 0 0 0 0 rgba(229,72,61,.7); } 70%, 100% { box-shadow: 0 0 0 9px rgba(229,72,61,0); } }
+
+  /* ---------- word-by-word headings ---------- */
+  .wd { display: inline-block; overflow: hidden; vertical-align: top; padding-block: .12em; margin-block: -.12em; }
+  .wd > span { display: inline-block; transition: transform .85s var(--ease-out) calc(var(--wi, 0) * 55ms + var(--d, 0) * 90ms); }
+  .pre-words .wd > span { transform: translateY(110%) rotate(6deg); }
+
+  /* ---------- extra actions ---------- */
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .btn.small { font-size: .92rem; padding: .75rem 1.1rem; }
+  .btn.ghost.small { border-width: 1.5px; border-style: dashed; }
+  .btn.ghost svg { width: 18px; height: 18px; }
+
+  /* ---------- clickable gingham ribbon ---------- */
+  .ribbon {
+    display: block; position: relative; z-index: 2; text-decoration: none; overflow: hidden;
+    transform: rotate(1.6deg); margin-block: 10px 0;
+    background-color: var(--cotton);
+    background-image: linear-gradient(90deg, rgba(229,72,61,.55) 50%, transparent 50%), linear-gradient(rgba(229,72,61,.55) 50%, transparent 50%);
+    background-size: 22px 22px;
+    border-block: 3px solid var(--red-deep);
+    box-shadow: 0 12px 30px rgba(0,0,0,.35);
+  }
+  .ribbon-track { display: inline-flex; white-space: nowrap; padding-block: 14px; animation: ribbon 26s linear infinite; will-change: transform; }
+  .ribbon:hover .ribbon-track { animation-play-state: paused; }
+  .ribbon-track > span { margin-inline: 10px; font: 800 clamp(1rem, 2.2vw, 1.35rem)/1 var(--display); color: var(--ink); background: var(--cotton); padding: .55em 1em; border-radius: 999px; box-shadow: 0 3px 0 rgba(0,0,0,.18); }
+  .ribbon-track > span.cta { background: var(--red); color: var(--cotton); }
+  @keyframes ribbon { to { transform: translateX(-50%); } }
+
+  /* ---------- GPU layers for things that move every frame ---------- */
+  [data-swing], .tape-track, .hero-art .pouch-wrap > svg { will-change: transform; }
+  .hero-art .pouch-wrap > svg { transform: translate3d(0, calc(var(--sy, 0) * -0.14px), 0) rotate(calc(var(--sy, 0) * 0.018deg)); }
+  .step-card { transition: transform .45s var(--ease-spring); }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero-art { max-width: 380px; order: -1; margin-bottom: -10px; }
+    .incl { grid-template-columns: minmax(0, 1fr); }
+    .cut-copy { grid-template-columns: minmax(0, 1fr); }
+    .methods { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .who { grid-template-columns: minmax(0, 1fr); }
+    .cut { aspect-ratio: 4 / 5; }
+    .cut .fabric { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; }
+    .line { height: 190px; }
+    .peg .lbl { font-size: .56rem; letter-spacing: 0; }
+    .countdown { gap: 10px; }
+    .countdown .cd-lbl { flex-basis: 100%; }
+    .cd { min-width: 64px; }
+    .cd b { font-size: 1.7rem; }
+    .hero-art { max-width: 240px; margin-bottom: -18px; }
+    .hero { padding-top: 12px; }
+  }
+
+  @media (max-width: 760px) {
+    .top.scrolled, .mbar { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(15,24,48,.97); }
+    .hero-cta .live { order: 3; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+    .pre-words .wd > span { transform: none; }
+    .btn.big::before { display: none; }
+    .rv.pre { opacity: 1; transform: none; }
+    .strike path { stroke-dashoffset: 0 !important; }
+    .hero-hand { clip-path: none !important; }
+    .peg .drop { transform: none; opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= SHARED ART ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="pat-gingham" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#f3f1ec"/>
+      <rect width="12" height="6" fill="#e5483d" fill-opacity=".5"/>
+      <rect width="6" height="12" fill="#e5483d" fill-opacity=".5"/>
+    </pattern>
+    <pattern id="pat-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#f3b63f"/>
+      <circle cx="3" cy="3" r="1.7" fill="#18253f"/>
+      <circle cx="9" cy="9" r="1.7" fill="#18253f"/>
+    </pattern>
+    <pattern id="pat-stripe" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <rect width="10" height="10" fill="#79d2b8"/>
+      <rect width="4" height="10" fill="#4fae93"/>
+    </pattern>
+    <pattern id="pat-floral" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#f59bbf"/>
+      <g fill="#f3f1ec">
+        <circle cx="9" cy="5.6" r="2.2"/><circle cx="9" cy="12.4" r="2.2"/><circle cx="5.6" cy="9" r="2.2"/><circle cx="12.4" cy="9" r="2.2"/>
+      </g>
+      <circle cx="9" cy="9" r="1.7" fill="#f3b63f"/>
+      <circle cx="0" cy="0" r="1.2" fill="#e5483d"/><circle cx="18" cy="18" r="1.2" fill="#e5483d"/>
+    </pattern>
+    <pattern id="pat-denim" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#3d5a8f"/>
+      <rect width="1.4" height="6" fill="#5674aa"/>
+    </pattern>
+    <pattern id="pat-cord" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#2e8a62"/>
+      <rect width="3" height="7" fill="#3a9c71"/>
+    </pattern>
+    <pattern id="pat-paper" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="28" height="28" fill="#f6f3ee"/>
+      <rect width="13" height="28" fill="#e5483d"/>
+      <circle cx="20.5" cy="7" r="2" fill="#e8b84a"/>
+      <circle cx="20.5" cy="21" r="2" fill="#e8b84a"/>
+    </pattern>
+    <linearGradient id="shade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0f1830" stop-opacity=".38"/>
+      <stop offset=".45" stop-color="#0f1830" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#0f1830" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="clip-body">
+      <path d="M44 74C30 118 28 168 48 196Q100 214 152 196C172 168 170 118 156 74Z"/>
+    </clipPath>
+
+    <!-- Patchwork pouch, 200 × 220 -->
+    <symbol id="pouchBody" viewBox="0 0 200 220" overflow="visible">
+      <ellipse cx="100" cy="206" rx="64" ry="9" fill="#0f1830" opacity=".35"/>
+      <g clip-path="url(#clip-body)">
+        <rect x="20" y="60" width="92" height="76" fill="url(#pat-gingham)"/>
+        <rect x="112" y="60" width="80" height="64" fill="url(#pat-floral)"/>
+        <rect x="20" y="136" width="72" height="90" fill="url(#pat-dots)"/>
+        <rect x="92" y="124" width="100" height="102" fill="url(#pat-denim)"/>
+        <path d="M112 60V124M20 136H92V226M92 124H192" stroke="#f3f1ec" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+        <path d="M140 150l5.6 11.4 12.6 1.8-9.1 8.9 2.1 12.5L140 178.7l-11.2 5.9 2.1-12.5-9.1-8.9 12.6-1.8Z" fill="#f3b63f" stroke="#0f1830" stroke-width="1.4" stroke-dasharray="3 2.4"/>
+        <rect x="20" y="60" width="180" height="170" fill="url(#shade)"/>
+      </g>
+      <path d="M44 74C30 118 28 168 48 196Q100 214 152 196C172 168 170 118 156 74" fill="none" stroke="#0f1830" stroke-opacity=".35" stroke-width="2"/>
+      <path d="M44 74Q34 50 50 36Q66 50 78 34Q92 48 100 32Q108 48 122 34Q134 50 150 36Q166 50 156 74Z" fill="url(#pat-cord)"/>
+      <path d="M44 74Q34 50 50 36Q66 50 78 34Q92 48 100 32Q108 48 122 34Q134 50 150 36Q166 50 156 74Z" fill="url(#shade)"/>
+      <path d="M42 76Q100 92 158 76" fill="none" stroke="#b9342b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M42 76Q100 92 158 76" fill="none" stroke="#f3f1ec" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="pouchBow" viewBox="0 0 200 220" overflow="visible">
+      <path d="M100 85C80 64 62 76 72 92C80 102 93 94 100 85Z" fill="#e5483d" stroke="#b9342b" stroke-width="2"/>
+      <path d="M100 85C120 64 138 76 128 92C120 102 107 94 100 85Z" fill="#e5483d" stroke="#b9342b" stroke-width="2"/>
+      <path d="M99 88C95 106 88 120 82 132M101 88C105 106 113 118 119 130" fill="none" stroke="#e5483d" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="100" cy="87" r="6.5" fill="#b9342b"/>
+    </symbol>
+
+    <symbol id="sym-star" viewBox="-10 -10 20 20"><path d="M0-9L2.2-2.2L9 0L2.2 2.2L0 9L-2.2 2.2L-9 0L-2.2-2.2Z"/></symbol>
+  </defs>
+</svg>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<!-- ================= INTRO ================= -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+  <div class="panel l"></div>
+  <div class="panel r"></div>
+  <button class="intro-skip" type="button" data-enter><span class="pl">Pomiń</span><span class="en">Skip</span> ✕</button>
+
+  <div class="intro-inner">
+    <svg class="stage" viewBox="0 0 360 290" aria-hidden="true">
+      <defs>
+        <clipPath id="tear-l"><path d="M0 0H183L176 40L188 78L175 118L187 158L176 198L188 238L179 290H0Z"/></clipPath>
+        <clipPath id="tear-r"><path d="M360 0H183L176 40L188 78L175 118L187 158L176 198L188 238L179 290H360Z"/></clipPath>
+        <g id="paperGift">
+          <rect x="112" y="128" width="136" height="112" rx="4" fill="url(#pat-paper)"/>
+          <rect x="104" y="110" width="152" height="28" rx="4" fill="url(#pat-paper)"/>
+          <rect x="104" y="110" width="152" height="28" rx="4" fill="#0f1830" fill-opacity=".12"/>
+          <rect x="173" y="110" width="14" height="130" fill="#f3b63f"/>
+          <rect x="112" y="170" width="136" height="12" fill="#f3b63f"/>
+          <path d="M180 108C160 84 140 94 150 108C156 116 170 114 180 108Z" fill="#f3b63f" stroke="#c88f1f" stroke-width="2"/>
+          <path d="M180 108C200 84 220 94 210 108C204 116 190 114 180 108Z" fill="#f3b63f" stroke="#c88f1f" stroke-width="2"/>
+          <circle cx="180" cy="108" r="6" fill="#c88f1f"/>
+        </g>
+        <mask id="stitch-reveal" maskUnits="userSpaceOnUse" x="-20" y="-20" width="400" height="330">
+          <path class="stitch-mask" pathLength="1" d="M124 108C110 152 108 202 128 230Q180 248 232 230C252 202 250 152 236 108" fill="none" stroke="#fff" stroke-width="10"/>
+        </mask>
+      </defs>
+
+      <!-- sparkles -->
+      <g fill="#f3b63f">
+        <use class="spark" href="#sym-star" x="40" y="70" width="22" height="22" style="--sd:2.7s"/>
+        <use class="spark" href="#sym-star" x="300" y="56" width="16" height="16" style="--sd:3.1s"/>
+        <use class="spark" href="#sym-star" x="306" y="200" width="20" height="20" style="--sd:2.9s"/>
+        <use class="spark" href="#sym-star" x="34" y="196" width="14" height="14" style="--sd:3.4s"/>
+      </g>
+      <g fill="#f3f1ec">
+        <use class="spark" href="#sym-star" x="76" y="20" width="12" height="12" style="--sd:3.6s"/>
+        <use class="spark" href="#sym-star" x="262" y="18" width="12" height="12" style="--sd:3.3s"/>
+      </g>
+
+      <!-- the pouch that replaces the paper -->
+      <g class="pouch-pop">
+        <use href="#pouchBody" x="80" y="34" width="200" height="220"/>
+        <path d="M124 108C110 152 108 202 128 230Q180 248 232 230C252 202 250 152 236 108" fill="none" stroke="#f3f1ec" stroke-width="2.4" stroke-dasharray="6 5" mask="url(#stitch-reveal)" transform="translate(0 0)"/>
+        <g class="bow"><use href="#pouchBow" x="80" y="34" width="200" height="220"/></g>
+      </g>
+
+      <!-- paper gift that gets cut -->
+      <g class="gift-drop">
+        <g class="half l" clip-path="url(#tear-l)"><use href="#paperGift"/></g>
+        <g class="half r" clip-path="url(#tear-r)"><use href="#paperGift"/></g>
+        <path class="cutline" pathLength="1" d="M183 96L176 130L188 158L175 190L187 220L180 246" fill="none" stroke="#0f1830" stroke-width="2.4" stroke-dasharray="1" stroke-linecap="round"/>
+      </g>
+
+      <!-- scissors -->
+      <g class="scissors">
+        <g transform="translate(181 60)">
+          <g class="blade-a">
+            <path d="M-2 0L3 46L-1 49L-5 2Z" fill="#dfe5ef" stroke="#8b96ad" stroke-width="1"/>
+            <circle cx="-10" cy="-18" r="9" fill="none" stroke="#e5483d" stroke-width="5"/>
+            <path d="M-5 -10L-1 0" stroke="#e5483d" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <g class="blade-b">
+            <path d="M2 0L-3 46L1 49L5 2Z" fill="#f3f1ec" stroke="#8b96ad" stroke-width="1"/>
+            <circle cx="10" cy="-18" r="9" fill="none" stroke="#e5483d" stroke-width="5"/>
+            <path d="M5 -10L1 0" stroke="#e5483d" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <circle r="3" fill="#0f1830"/>
+        </g>
+      </g>
+    </svg>
+
+    <p class="intro-kicker">Shvoov eco deco · 13.12</p>
+    <h1 class="intro-title" id="intro-title">
+      <span class="pl"><span class="w" style="--wd:.45s">Nie</span> <span class="w" style="--wd:.55s">marnuj</span> <span class="w" style="--wd:.65s">pieniędzy</span><br><span class="w" style="--wd:.75s">na</span> <span class="strike-wrap"><span class="w" style="--wd:.85s">papier</span><svg class="strike" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12L12 6L22 13L32 6L42 13L52 6L62 13L72 6L82 13L92 6L98 10"/></svg></span></span>
+      <span class="en"><span class="w" style="--wd:.45s">Don’t</span> <span class="w" style="--wd:.55s">waste</span> <span class="w" style="--wd:.65s">money</span> <span class="w" style="--wd:.7s">on</span><br><span class="w" style="--wd:.75s">wrapping</span> <span class="strike-wrap"><span class="w" style="--wd:.85s">paper</span><svg class="strike" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12L12 6L22 13L32 6L42 13L52 6L62 13L72 6L82 13L92 6L98 10"/></svg></span></span>
+    </h1>
+    <p class="hand intro-hand"><span class="pl">zapakuj prezenty w upcyclingowy woreczek</span><span class="en">wrap your gifts in an upcycled pouch</span></p>
+    <div class="intro-actions">
+      <button class="btn big" type="button" data-enter id="intro-enter"><span class="pl">Wchodzę</span><span class="en">Come in</span> <span class="arrow" aria-hidden="true">→</span></button>
+    </div>
+    <p class="intro-meta"><span class="pl">niedziela 13.12 · 18:00–20:00 · Stary Mokotów</span><span class="en">Sunday 13.12 · 6–8 pm · Stary Mokotów</span></p>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#start" aria-label="Shvoov eco deco">
+      <svg viewBox="0 0 200 220" aria-hidden="true"><use href="#pouchBody"/><use href="#pouchBow"/></svg>
+      <span>Shvoov eco deco</span>
+    </a>
+    <div class="top-right">
+      <a class="btn" href="#zapisy"><span class="pl">Zapisz się</span><span class="en">Sign up</span></a>
+      <div class="lang" role="group" aria-label="Język / Language">
+        <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="start">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker rv"><span class="pl">Warsztaty szycia · Shvoov eco deco</span><span class="en">Sewing workshop · Shvoov eco deco</span></p>
+        <h1 class="hero-title rv" style="--d:1">
+          <span class="pl">Nie marnuj pieniędzy na <span class="strike-wrap">papier<svg class="strike" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12L12 6L22 13L32 6L42 13L52 6L62 13L72 6L82 13L92 6L98 10"/></svg></span></span>
+          <span class="en">Don’t waste money on wrapping <span class="strike-wrap">paper<svg class="strike" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12L12 6L22 13L32 6L42 13L52 6L62 13L72 6L82 13L92 6L98 10"/></svg></span></span>
+        </h1>
+        <p class="hand hero-hand rv" style="--d:2"><span class="pl">zapakuj swoje prezenty w upcyclingowy woreczek</span><span class="en">wrap your gifts in an upcycled pouch</span></p>
+        <p class="lead rv" style="--d:3">
+          <span class="pl">Szyjemy woreczki na prezenty świąteczne z materiałów z drugiego obiegu. Dla osób, które nie umieją szyć, i dla tych, które szyją na maszynie.</span>
+          <span class="en">We sew Christmas gift pouches from second-hand fabrics. For people who can’t sew yet and for those who already sew on a machine.</span>
+        </p>
+        <ul class="labels rv" style="--d:4" aria-label="Najważniejsze informacje">
+          <li class="label"><span class="pl">niedziela 13.12</span><span class="en">Sunday 13.12</span></li>
+          <li class="label"><span class="pl">18:00–20:00</span><span class="en">6–8 pm</span></li>
+          <li class="label">Stary Mokotów</li>
+          <li class="label"><b>119 zł</b></li>
+          <li class="label"><span class="pl">max 6 osób</span><span class="en">max 6 people</span></li>
+        </ul>
+        <div class="hero-cta rv" style="--d:5">
+          <a class="btn big" href="#zapisy"><span class="pl">Zapisz się</span><span class="en">Sign up</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#w-cenie"><span class="pl">Co jest w cenie?</span><span class="en">What’s included?</span></a>
+          <span class="live" data-live aria-live="polite"><i aria-hidden="true"></i><span data-live-text></span></span>
+        </div>
+      </div>
+
+      <div class="hero-art rv" style="--d:2" id="hero-art" aria-hidden="false">
+        <div class="layer" data-depth="18" style="left:2%; top:8%"><div class="chip-patch p-gingham float" style="position:relative; animation-delay:-1s"></div></div>
+        <div class="layer" data-depth="-14" style="right:6%; top:2%"><div class="chip-patch p-floral float" style="position:relative; transform:rotate(12deg); animation-delay:-3s"></div></div>
+        <div class="layer" data-depth="26" style="left:0%; bottom:16%"><div class="chip-patch p-stripe float" style="position:relative; width:44px; height:44px; transform:rotate(-10deg); animation-delay:-2s"></div></div>
+        <div class="layer" data-depth="-22" style="right:0; bottom:6%"><div class="button-dot float" style="position:relative; animation-delay:-4s"></div></div>
+        <div class="layer" data-depth="10" style="left:20%; top:-2%"><div class="button-dot float" style="position:relative; width:22px; height:22px; background:var(--mint); animation-delay:-2.5s"></div></div>
+
+        <div class="layer pouch-wrap" data-depth="6" id="hero-pouch">
+          <svg viewBox="0 0 200 220" class="idle" aria-hidden="true">
+            <g class="pouch-body-g"><use href="#pouchBody"/></g>
+            <g class="bow-g"><use href="#pouchBow"/></g>
+          </svg>
+          <button class="pouch-btn" type="button" id="pouch-btn" aria-label="Potrząśnij woreczkiem / Shake the pouch"></button>
+        </div>
+
+        <div class="layer tag-hang" data-depth="12">
+          <div data-swing="1.2" style="transform-origin:50% 0">
+            <svg viewBox="0 0 140 170" aria-hidden="true">
+              <path d="M70 0C70 20 70 30 70 44" stroke="#f3f1ec" stroke-width="1.6" fill="none"/>
+              <path d="M30 56L56 40H84L110 56V156Q110 166 100 166H40Q30 166 30 156Z" fill="#f3f1ec"/>
+              <path d="M38 60L58 47H82L102 60V152Q102 158 96 158H44Q38 158 38 152Z" fill="none" stroke="#18253f" stroke-opacity=".35" stroke-dasharray="4 3"/>
+              <circle cx="70" cy="56" r="6" fill="#18253f"/>
+              <text x="70" y="106" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="36" fill="#e5483d">119 zł</text>
+              <text x="70" y="134" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="9" fill="#18253f">13.12 · 18:00</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAPE ================= -->
+  <div class="tape" aria-hidden="true">
+    <div class="tape-band"><div class="tape-track" id="tape"></div></div>
+  </div>
+
+  <!-- ================= PAPER vs POUCH ================= -->
+  <section class="sec" id="papier">
+    <div class="wrap">
+      <div class="cut-copy">
+        <div class="sec-head" style="margin:0">
+          <p class="kicker rv"><span class="pl">Z drugiego obiegu</span><span class="en">Second-hand fabrics</span></p>
+          <h2 class="rv" style="--d:1"><span class="pl">Przetnij papier, zostaw <span class="hand" style="font-size:1.15em">woreczek</span></span><span class="en">Cut the paper, keep <span class="hand" style="font-size:1.15em">the pouch</span></span></h2>
+        </div>
+        <p class="lead rv" style="--d:2"><span class="pl">Zamiast wydawać pieniądze na papier, zapakuj prezenty w woreczek, który uszyjesz z materiałów z drugiego obiegu.</span><span class="en">Instead of spending money on wrapping paper, wrap your gifts in a pouch you sew yourself from second-hand fabrics.</span></p>
+      </div>
+
+      <div class="cut rv" style="--d:1" id="cut">
+        <div class="side paper"></div>
+        <div class="side fabric" aria-hidden="true">
+          <i class="p-gingham"></i><i class="p-floral"></i><i class="p-dots"></i><i class="p-stripe"></i><i class="p-cord"></i>
+        </div>
+        <span class="tagline l"><span class="pl">papier</span><span class="en">paper</span></span>
+        <span class="tagline r"><span class="pl">woreczek z drugiego obiegu</span><span class="en">second-hand fabric pouch</span></span>
+        <input type="range" id="cut-range" min="4" max="96" value="62" aria-label="Przesuń nożyczki / Move the scissors">
+        <div class="handle" aria-hidden="true">
+          <div class="sc">
+            <svg viewBox="0 0 60 60">
+              <g class="ba"><path d="M29 28L52 26L53 28L30 31Z" fill="#8b96ad"/><circle cx="14" cy="20" r="7" fill="none" stroke="#e5483d" stroke-width="4"/><path d="M19 24L29 28" stroke="#e5483d" stroke-width="4" stroke-linecap="round"/></g>
+              <g class="bb"><path d="M29 32L52 34L53 32L30 29Z" fill="#b9c4da"/><circle cx="14" cy="40" r="7" fill="none" stroke="#e5483d" stroke-width="4"/><path d="M19 36L29 32" stroke="#e5483d" stroke-width="4" stroke-linecap="round"/></g>
+              <circle cx="30" cy="30" r="2.4" fill="#0f1830"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <p class="cut-hint rv" style="--d:2">
+        <svg viewBox="0 0 60 30" aria-hidden="true"><path d="M4 22C18 4 36 4 52 16M52 16L42 16M52 16L48 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="pl">przeciągnij nożyczki</span><span class="en">drag the scissors</span>
+      </p>
+    </div>
+  </section>
+
+  <svg class="seam-div" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20Q150 0 300 20T600 20T900 20T1200 20"/></svg>
+
+  <!-- ================= WHO ================= -->
+  <section class="sec" id="dla-kogo">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker rv"><span class="pl">Dla kogo</span><span class="en">Who it’s for</span></p>
+        <h2 class="rv" style="--d:1"><span class="pl">Umiesz szyć czy nie, jest miejsce dla Ciebie</span><span class="en">Sewer or not, there’s a seat for you</span></h2>
+      </div>
+      <div class="who">
+        <article class="card rv" style="--d:1">
+          <svg class="stitchbox" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%"/></svg>
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 92 92">
+              <circle cx="46" cy="46" r="34" fill="url(#pat-gingham)"/>
+              <circle cx="46" cy="46" r="34" fill="none" stroke="#f3f1ec" stroke-width="2" stroke-dasharray="5 4"/>
+              <g class="hand-sew">
+                <path d="M46 6C60 8 74 18 80 34" fill="none" stroke="#e5483d" stroke-width="2.4" stroke-linecap="round"/>
+                <g transform="translate(80 34) rotate(64)"><path d="M0 -2L26 -1L32 0L26 1L0 2Z" fill="#dfe5ef"/><ellipse cx="4" cy="0" rx="3" ry=".7" fill="#18253f"/></g>
+              </g>
+            </svg>
+          </div>
+          <p class="big-q"><span class="pl">Nie umiesz szyć?</span><span class="en">Can’t sew yet?</span></p>
+          <p class="ans"><span class="pl">Ten warsztat jest też dla Ciebie.</span><span class="en">This workshop is for you too.</span></p>
+        </article>
+        <article class="card c2 rv" style="--d:2">
+          <svg class="stitchbox" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%"/></svg>
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 92 92">
+              <rect x="8" y="70" width="76" height="10" rx="3" fill="#f3f1ec"/>
+              <path d="M14 70V30Q14 18 26 18H72Q80 18 80 26V42H58V70Z" fill="#f3f1ec"/>
+              <rect x="20" y="26" width="22" height="8" rx="2" fill="#e5483d"/>
+              <circle cx="72" cy="30" r="5" fill="#f3b63f"/>
+              <rect x="56" y="42" width="10" height="8" fill="#b9c4da"/>
+              <g class="needle-bob"><rect x="60" y="50" width="2.4" height="14" fill="#18253f"/></g>
+              <path d="M8 66H84" stroke="#18253f" stroke-width="1.5" stroke-dasharray="4 3"/>
+            </svg>
+          </div>
+          <p class="big-q"><span class="pl">Szyjesz na maszynie?</span><span class="en">Sew on a machine?</span></p>
+          <p class="ans"><span class="pl">Ciebie też zapraszam.</span><span class="en">You’re invited too.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INCLUDED ================= -->
+  <section class="sec" id="w-cenie" style="padding-top:0">
+    <div class="wrap incl">
+      <div class="price-hang rv" aria-hidden="true">
+        <span class="pin"></span>
+        <div class="price-tag" data-swing="1.6">
+          <span class="string" style="position:absolute; left:50%; top:-70px; height:84px; width:2px; background:var(--cotton-dim)"></span>
+          <svg viewBox="0 0 240 300">
+            <path d="M40 40L90 8H150L200 40V280Q200 296 184 296H56Q40 296 40 280Z" fill="#f3b63f"/>
+            <path d="M52 46L94 20H146L188 46V276Q188 284 180 284H60Q52 284 52 276Z" fill="none" stroke="#0f1830" stroke-opacity=".4" stroke-width="2" stroke-dasharray="7 5"/>
+            <circle cx="120" cy="40" r="10" fill="#18253f"/>
+            <text x="120" y="150" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="76" fill="#0f1830" letter-spacing="-3">119</text>
+            <text class="pl" x="120" y="196" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="44" fill="#b9342b">złotych</text>
+            <text class="en" x="120" y="196" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="44" fill="#b9342b">złoty (PLN)</text>
+            <path d="M80 226H160" stroke="#0f1830" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 4"/>
+            <text class="pl" x="120" y="254" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="13" fill="#0f1830" letter-spacing="1.5">13.12 · 18:00</text>
+            <text class="en" x="120" y="254" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="13" fill="#0f1830" letter-spacing="1.5">13.12 · 6 PM</text>
+          </svg>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head">
+          <p class="kicker rv"><span class="pl">Cena</span><span class="en">Price</span></p>
+          <h2 class="rv" style="--d:1"><span class="pl">119 zł, a w cenie</span><span class="en">119 zł, and that includes</span></h2>
+        </div>
+        <ul class="incl-list">
+          <li class="rv" style="--d:1">
+            <span class="ic p-gingham" aria-hidden="true"></span>
+            <span class="t"><span class="pl">wszystkie materiały i dodatki</span><span class="en">all materials and extras</span><span class="s"><span class="pl">tkaniny z drugiego obiegu</span><span class="en">second-hand fabrics</span></span></span>
+          </li>
+          <li class="rv" style="--d:2">
+            <span class="ic" style="background:var(--pine)" aria-hidden="true"><svg viewBox="0 0 34 34"><rect x="3" y="26" width="28" height="4" rx="1" fill="#f3f1ec"/><path d="M5 26V11Q5 6 10 6H27Q30 6 30 9V15H22V26Z" fill="#f3f1ec"/><rect x="23" y="18" width="1.6" height="6" fill="#f3f1ec"/></svg></span>
+            <span class="t"><span class="pl">stanowisko z maszyną do szycia</span><span class="en">your own sewing-machine station</span></span>
+          </li>
+          <li class="rv" style="--d:3">
+            <span class="ic" style="background:var(--red)" aria-hidden="true"><svg viewBox="0 0 200 220"><use href="#pouchBody"/><use href="#pouchBow"/></svg></span>
+            <span class="t"><span class="pl">wychodzisz z tym, co uszyjesz</span><span class="en">you take home whatever you make</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <svg class="seam-div" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20Q150 40 300 20T600 20T900 20T1200 20"/></svg>
+
+  <!-- ================= SPOTS ================= -->
+  <section class="sec" id="miejsca">
+    <div class="wrap">
+      <div class="spots-top">
+        <div class="sec-head" style="margin:0">
+          <p class="kicker rv"><span class="pl">Kameralnie</span><span class="en">Small group</span></p>
+          <h2 class="rv" style="--d:1"><span class="pl">Maksymalnie 6 osób</span><span class="en">Six people, max</span></h2>
+        </div>
+        <div class="rv" style="--d:2; display:grid; gap:12px; justify-items:end">
+          <div class="counter" aria-live="polite">
+            <span class="n" id="spots-n">6</span>
+            <span class="of" id="spots-of"></span>
+          </div>
+          <span class="hurry" id="hurry" hidden></span>
+        </div>
+      </div>
+
+      <div class="line" id="line">
+        <svg viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 34Q500 120 1020 34"/></svg>
+      </div>
+
+      <div class="countdown rv" id="countdown" aria-label="Odliczanie / Countdown">
+        <span class="cd-lbl"><span class="pl">do warsztatów zostało</span><span class="en">the workshop starts in</span></span>
+        <div class="cd"><b data-cd="d">00</b><small><span class="pl">dni</span><span class="en">days</span></small></div>
+        <div class="cd"><b data-cd="h">00</b><small><span class="pl">godz.</span><span class="en">hours</span></small></div>
+        <div class="cd"><b data-cd="m">00</b><small>min</small></div>
+        <div class="cd"><b data-cd="s">00</b><small><span class="pl">sek.</span><span class="en">sec</span></small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING ================= -->
+  <section class="sec" id="zapisy" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker rv"><span class="pl">Jak się zapisać</span><span class="en">How to book</span></p>
+        <h2 class="rv" style="--d:1"><span class="pl">Trzy ściegi do zapisu</span><span class="en">Three stitches to book</span></h2>
+      </div>
+
+      <div class="steps" id="steps">
+        <svg class="thread" viewBox="0 0 24 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="base" d="M12 0C20 16 4 33 12 50S20 84 12 100"/>
+          <path class="live" pathLength="1" d="M12 0C20 16 4 33 12 50S20 84 12 100"/>
+        </svg>
+
+        <div class="step rv">
+          <div class="num"><span>1</span></div>
+          <div class="step-card">
+            <svg class="stitchbox" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%"/></svg>
+            <h3><span class="pl">Wypełnij formularz</span><span class="en">Fill in the form</span></h3>
+            <p><span class="pl">Imię, kontakt i sposób płatności.</span><span class="en">Your name, contact details and how you’ll pay.</span></p>
+            <div>
+              <a class="btn" data-form href="#zapisy" target="_blank" rel="noopener"><span class="pl">Otwórz formularz</span><span class="en">Open the form</span> <span class="arrow" aria-hidden="true">→</span></a>
+              <span class="form-ph" data-form-ph hidden><span class="ph">[do uzupełnienia: link do formularza]</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step rv">
+          <div class="num"><span>2</span></div>
+          <div class="step-card">
+            <svg class="stitchbox" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%"/></svg>
+            <h3><span class="pl">Zapłać</span><span class="en">Pay</span></h3>
+            <div class="big-price"><b>119 zł</b><span><span class="pl">wszystkie materiały i dodatki oraz stanowisko z maszyną do szycia</span><span class="en">all materials and extras plus a sewing-machine station</span></span></div>
+            <p><span class="pl">Wybierz jeden sposób. Linki PayPal i Revolut mają już wpisaną kwotę.</span><span class="en">Pick one. The PayPal and Revolut links already include the amount.</span></p>
+            <div class="methods">
+              <button type="button" class="method blik" data-copy="604436886">
+                <span class="m-name">BLIK</span>
+                <span class="m-value">604 43 68 86</span>
+                <span class="m-sub"><span class="pl">przelew na telefon</span><span class="en">phone transfer (Polish banks)</span></span>
+                <span class="m-act"><span class="pl">Kopiuj numer</span><span class="en">Copy number</span></span>
+              </button>
+              <a class="method" href="https://www.paypal.com/paypalme/juneinherjunes/119PLN" target="_blank" rel="noopener">
+                <span class="m-name">PayPal</span>
+                <span class="m-value">paypal.me/juneinherjunes</span>
+                <span class="m-sub"><span class="pl">kwota: 119 zł</span><span class="en">amount: 119 PLN</span></span>
+                <span class="m-act"><span class="pl">Zapłać</span><span class="en">Pay</span> →</span>
+              </a>
+              <a class="method" href="https://revolut.me/justynjt29?currency=PLN&amp;amount=11900" target="_blank" rel="noopener">
+                <span class="m-name">Revolut</span>
+                <span class="m-value">revolut.me/justynjt29</span>
+                <span class="m-sub"><span class="pl">kwota: 119 zł</span><span class="en">amount: 119 PLN</span></span>
+                <span class="m-act"><span class="pl">Zapłać</span><span class="en">Pay</span> →</span>
+              </a>
+            </div>
+            <div class="ref">
+              <div>
+                <span class="lbl"><span class="pl">Tytuł wpłaty</span><span class="en">Payment reference</span></span>
+                <code id="ref-text"></code>
+              </div>
+              <button type="button" class="mini" id="ref-copy" hidden><span class="pl">Kopiuj</span><span class="en">Copy</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="step rv">
+          <div class="num"><span>3</span></div>
+          <div class="step-card">
+            <svg class="stitchbox" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%"/></svg>
+            <h3><span class="pl">Dostaniesz adres</span><span class="en">Get the address</span></h3>
+            <p><span class="pl">Pracownia Shvoov eco deco jest na Starym Mokotowie. Dokładny adres podaję po zakupie biletu.</span><span class="en">The Shvoov eco deco studio is in Stary Mokotów, Warsaw. I’ll send the exact address after you buy your ticket.</span></p>
+            <div><a class="btn ghost small" data-cal href="#zapisy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10H21M8 3V7M16 3V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="pl">Dodaj do kalendarza</span><span class="en">Add to calendar</span></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="sec" id="pytania" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="kicker rv"><span class="pl">Pytania</span><span class="en">Questions</span></p>
+        <h2 class="rv" style="--d:1"><span class="pl">Zanim zapytasz</span><span class="en">Before you ask</span></h2>
+      </div>
+      <div class="faq rv" style="--d:2">
+        <details>
+          <summary><span><span class="pl">Nie umiem szyć. Czy to dla mnie?</span><span class="en">I can’t sew. Is this for me?</span></span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a"><span class="pl">Tak. Warsztat jest dla osób, które nie umieją szyć, i dla tych, które szyją na maszynie.</span><span class="en">Yes. The workshop is for people who can’t sew and for those who already sew on a machine.</span></div>
+        </details>
+        <details>
+          <summary><span><span class="pl">Co jest w cenie?</span><span class="en">What does the price include?</span></span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a"><span class="pl">119 zł obejmuje wszystkie materiały i dodatki oraz stanowisko z maszyną do szycia.</span><span class="en">119 zł covers all materials and extras plus your own sewing-machine station.</span></div>
+        </details>
+        <details>
+          <summary><span><span class="pl">Z czego szyjemy?</span><span class="en">What do we sew with?</span></span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a"><span class="pl">Z materiałów z drugiego obiegu.</span><span class="en">Second-hand fabrics.</span></div>
+        </details>
+        <details>
+          <summary><span><span class="pl">Gdzie dokładnie jest pracownia?</span><span class="en">Where exactly is the studio?</span></span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a"><span class="pl">Na Starym Mokotowie w Warszawie. Dokładny adres podaję po zakupie biletu.</span><span class="en">In Stary Mokotów, Warsaw. I’ll send the exact address after you buy your ticket.</span></div>
+        </details>
+        <details>
+          <summary><span><span class="pl">Co zabiorę do domu?</span><span class="en">What do I take home?</span></span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a"><span class="pl">Wychodzisz z tym, co uszyjesz.</span><span class="en">Whatever you make.</span></div>
+        </details>
+        <details class="en">
+          <summary><span>What language is the workshop in?</span><span class="pm" aria-hidden="true">+</span></summary>
+          <div class="a" id="lang-answer"></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RIBBON ================= -->
+  <a class="ribbon" href="#zapisy" aria-label="Zapisz się / Sign up">
+    <span class="ribbon-track" id="ribbon" aria-hidden="true"></span>
+  </a>
+
+  <!-- ================= FINAL ================= -->
+  <section class="sec final">
+    <div class="wrap">
+      <div class="pouches rv" aria-hidden="true" id="final-pouches"></div>
+      <h2 class="rv" style="--d:1"><span class="pl">Miejsc jest tylko <em>6</em></span><span class="en">Only <em>6</em> spots</span></h2>
+      <p class="hand rv" style="--d:2; font-size:clamp(1.6rem,3.4vw,2.3rem)"><span class="pl">zapakuj prezenty w woreczek, nie w papier</span><span class="en">wrap your gifts in a pouch, not in paper</span></p>
+      <a class="btn big rv" style="--d:3" href="#zapisy"><span class="pl">Zapisz się</span><span class="en">Sign up</span> <span class="arrow" aria-hidden="true">→</span></a>
+      <span class="live rv" style="--d:3" data-live><i aria-hidden="true"></i><span data-live-text></span></span>
+      <div class="actions rv" style="--d:4">
+        <a class="btn ghost small" data-cal href="#zapisy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10H21M8 3V7M16 3V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="pl">Dodaj do kalendarza</span><span class="en">Add to calendar</span></a>
+        <button class="btn ghost small" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V15M7 8L12 3L17 8M5 13V19Q5 21 7 21H17Q19 21 19 19V13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pl">Wyślij znajomej</span><span class="en">Send to a friend</span></button>
+      </div>
+      <p class="meta rv" style="--d:5"><span class="pl">niedziela 13.12 · 18:00–20:00 · Stary Mokotów · 119 zł</span><span class="en">Sunday 13.12 · 6–8 pm · Stary Mokotów · 119 zł</span></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Shvoov eco deco · Stary Mokotów, Warszawa</span>
+    <span><span class="pl">uszyte z drugiego obiegu</span><span class="en">sewn from second-hand fabric</span> ✂</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <span class="info"><b>119 zł</b> · <span class="pl">nd 13.12, 18:00</span><span class="en">Sun 13.12, 6 pm</span><br><span class="mbar-spots" data-live-short></span></span>
+  <a class="btn" href="#zapisy"><span class="pl">Zapisz się</span><span class="en">Sign up</span> →</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ======================================================
+     EDIT HERE. Update by hand as sign-ups come in.
+     ====================================================== */
+  const CONFIG = {
+    formUrl: "https://docs.google.com/forms/d/e/1FAIpQLScKmAbgfXxMPyteS39YnZMbFQTlBawP_mftSyrzZGQUyKGWgA/viewform",   // Google Form (must be PUBLISHED in Google Forms to accept answers)
+    spotsTotal: 6,
+    spotsLeft: 6,                   // ← change as people pay
+    eventStart: "2026-12-13T18:00:00+01:00",
+    payRef: { pl: "WORECZKI + imię", en: "WORECZKI + your name" },
+    payRefCopy: "WORECZKI ",        // what the copy button copies
+    workshopLanguage: ""            // answer shown to English visitors
+  };
+  const PH = "[do uzupełnienia]";
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const root = document.documentElement;
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = matchMedia("(pointer: fine)").matches;
+  let lang = root.lang === "en" ? "en" : "pl";
+  const t = (pl, en) => (lang === "pl" ? pl : en);
+
+  /* ---------- language ---------- */
+  function setLang(l) {
+    lang = l; root.lang = l;
+    try { localStorage.setItem("woreczki-lang", l); } catch (e) {}
+    $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
+    tapeW = 0;
+    renderText();
+  }
+  $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+  /* ---------- form link ---------- */
+  $$("[data-form]").forEach(a => {
+    if (CONFIG.formUrl) a.href = CONFIG.formUrl;
+    else { a.setAttribute("aria-disabled", "true"); a.removeAttribute("target"); a.addEventListener("click", e => { e.preventDefault(); toast(t("Link do formularza: do uzupełnienia", "Form link: coming soon")); }); }
+  });
+  $$("[data-form-ph]").forEach(el => { el.hidden = !!CONFIG.formUrl; });
+
+  /* ---------- copy ---------- */
+  let toastTimer;
+  function toast(msg) {
+    const el = $("#toast"); el.textContent = msg; el.classList.add("on");
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("on"), 1900);
+  }
+  function copy(text, el, msg) {
+    const ok = () => { toast(msg || t("Skopiowano ✓", "Copied ✓")); if (el) burstFrom(el, 14); };
+    const fail = () => toast(t("Nie udało się skopiować: ", "Couldn’t copy: ") + text);
+    try { navigator.clipboard.writeText(text).then(ok, fail); } catch (e) { fail(); }
+  }
+  $$("[data-copy]").forEach(b => b.addEventListener("click", () => copy(b.dataset.copy, b)));
+  $("#ref-copy").addEventListener("click", e => copy(CONFIG.payRefCopy, e.currentTarget));
+
+  /* ---------- add to calendar (Google Calendar link) ---------- */
+  (function () {
+    const start = new Date(CONFIG.eventStart), end = new Date(start.getTime() + 2 * 36e5);
+    const fmt = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const url = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&text=" + encodeURIComponent("Upcyclingowe woreczki na prezenty – warsztaty szycia") +
+      "&dates=" + fmt(start) + "/" + fmt(end) +
+      "&details=" + encodeURIComponent("Shvoov eco deco · 119 zł (wszystkie materiały i dodatki oraz stanowisko z maszyną do szycia). Dokładny adres po zakupie biletu.") +
+      "&location=" + encodeURIComponent("Shvoov eco deco, Stary Mokotów, Warszawa");
+    $$("[data-cal]").forEach(a => { a.href = url; });
+  })();
+
+  /* ---------- share with a friend ---------- */
+  $$("[data-share]").forEach(b => b.addEventListener("click", async () => {
+    const url = location.href.split("#")[0];
+    const data = { title: document.title, text: t("Nie marnuj pieniędzy na papier – warsztaty szycia upcyclingowych woreczków na prezenty · 13.12 · 119 zł", "Don’t waste money on wrapping paper – upcycled gift-pouch sewing workshop · 13.12 · 119 zł"), url };
+    try { if (navigator.share) { await navigator.share(data); burstFrom(b, 20); return; } }
+    catch (e) { if (e && e.name === "AbortError") return; }
+    copy(url, b, t("Link skopiowany – wyślij go znajomej ✓", "Link copied – send it to a friend ✓"));
+  }));
+
+  /* ---------- every sign-up button throws a little confetti ---------- */
+  $$('a[href="#zapisy"]').forEach(a => a.addEventListener("click", () => burstFrom(a, 18)));
+
+  /* ---------- spots ---------- */
+  const TOTAL = CONFIG.spotsTotal;
+  const LEFT = Math.max(0, Math.min(TOTAL, CONFIG.spotsLeft));
+  function plMiejsc(n) { if (n === 1) return "miejsce"; const a = n % 10, b = n % 100; return (a >= 2 && a <= 4 && !(b >= 12 && b <= 14)) ? "miejsca" : "miejsc"; }
+
+  function renderText() {
+    $("#spots-n").textContent = String(LEFT);
+    $("#spots-of").textContent = LEFT > 0 ? t(`wolne z ${TOTAL}`, `free of ${TOTAL}`) : t("komplet", "full");
+    const h = $("#hurry");
+    if (LEFT > 0 && LEFT <= 3) {
+      h.hidden = false;
+      h.textContent = t(`${LEFT === 1 ? "Zostało" : "Zostały"} tylko ${LEFT} ${plMiejsc(LEFT)}`, `Only ${LEFT} spot${LEFT === 1 ? "" : "s"} left`);
+    } else if (LEFT === 0) { h.hidden = false; h.textContent = t("Komplet", "Fully booked"); }
+    else h.hidden = true;
+    $$(".peg .lbl").forEach((l, i) => { l.textContent = i < TOTAL - LEFT ? t("zajęte", "taken") : t("wolne", "free"); });
+    $$("[data-live]").forEach(el => { el.classList.toggle("low", LEFT <= 3); });
+    $$("[data-live-text]").forEach(el => { el.textContent = LEFT > 0 ? t(`Wolne miejsca: ${LEFT} z ${TOTAL}`, `Spots free: ${LEFT} of ${TOTAL}`) : t("Komplet", "Fully booked"); });
+    $$("[data-live-short]").forEach(el => { el.textContent = LEFT > 0 ? t(`wolne: ${LEFT}/${TOTAL}`, `free: ${LEFT}/${TOTAL}`) : t("komplet", "full"); });
+
+    const ref = $("#ref-text"); const r = CONFIG.payRef[lang];
+    if (r) { ref.textContent = r; } else { ref.innerHTML = `<span class="ph">${PH}</span>`; }
+    $("#ref-copy").hidden = !CONFIG.payRefCopy;
+    const la = $("#lang-answer");
+    if (CONFIG.workshopLanguage) la.textContent = CONFIG.workshopLanguage; else la.innerHTML = `<span class="ph">${PH}</span>`;
+  }
+
+  (function buildLine() {
+    const line = $("#line");
+    for (let i = 0; i < TOTAL; i++) {
+      const tt = (i + 1) / (TOTAL + 1);
+      const yy = (1 - tt) * (1 - tt) * 34 + 2 * (1 - tt) * tt * 120 + tt * tt * 34;
+      const peg = document.createElement("div");
+      peg.className = "peg" + (i < TOTAL - LEFT ? " taken" : "");
+      peg.style.left = (tt * 100) + "%";
+      peg.style.top = (yy / 220 * 100) + "%";
+      peg.style.setProperty("--i", i);
+      peg.innerHTML = `<div class="drop"><div class="sw" data-swing="${(0.8 + (i % 3) * 0.25).toFixed(2)}"><span class="clip"></span><svg viewBox="0 0 200 220"><use href="#pouchBody"/><use href="#pouchBow"/></svg><span class="lbl"></span></div></div>`;
+      peg.addEventListener("pointerenter", () => kick(peg.querySelector("[data-swing]"), (Math.random() > .5 ? 1 : -1) * 9));
+      line.appendChild(peg);
+    }
+    const fp = $("#final-pouches");
+    for (let i = 0; i < TOTAL; i++) {
+      const s = document.createElement("div"); s.className = "mini-p"; s.style.setProperty("--i", i);
+      s.innerHTML = `<svg viewBox="0 0 200 220"><use href="#pouchBody"/><use href="#pouchBow"/></svg>`;
+      fp.appendChild(s);
+    }
+  })();
+
+  /* ---------- tape marquee ---------- */
+  const tape = $("#tape");
+  (function buildTape() {
+    const items = [
+      ["Nie marnuj pieniędzy na papier", "Don’t waste money on paper"],
+      ["Zapakuj prezenty w woreczek", "Wrap your gifts in a pouch"],
+      ["13.12 · 18:00", "13.12 · 6 pm"],
+      ["Materiały z drugiego obiegu", "Second-hand fabrics"],
+      ["119 zł", "119 zł"],
+      ["Max 6 osób", "Max 6 people"]
+    ];
+    let html = "";
+    for (let k = 0; k < 4; k++) items.forEach(([p, e], i) => { html += `<span><b class="num">${(k * items.length + i + 1) * 10}</b><span class="pl">${p}</span><span class="en">${e}</span></span>`; });
+    tape.innerHTML = html;
+
+    const rib = [
+      ["Zapisz się", "Sign up", true], ["niedziela 13.12", "Sunday 13.12"], ["18:00–20:00", "6–8 pm"],
+      ["119 zł", "119 zł"], ["max 6 osób", "max 6 people"], ["Stary Mokotów", "Stary Mokotów"]
+    ];
+    let r = "";
+    for (let k = 0; k < 4; k++) rib.forEach(([p, e, cta]) => { r += `<span${cta ? ' class="cta"' : ""}><span class="pl">${p}</span><span class="en">${e}</span>${cta ? " →" : ""}</span>`; });
+    $("#ribbon").innerHTML = r;
+  })();
+
+  /* ---------- headings reveal word by word ---------- */
+  function splitWords(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = []; let n; while ((n = walker.nextNode())) if (n.data.trim()) nodes.push(n);
+    let i = 0;
+    nodes.forEach(node => {
+      const frag = document.createDocumentFragment();
+      node.data.split(/(\s+)/).forEach(part => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+        const w = document.createElement("span"); w.className = "wd";
+        const inner = document.createElement("span"); inner.textContent = part; inner.style.setProperty("--wi", i++);
+        w.appendChild(inner); frag.appendChild(w);
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+  $$("main h2 > .pl, main h2 > .en").forEach(splitWords);
+
+  /* ---------- canvas: snow, confetti, thread cursor ---------- */
+  const cv = $("#fx"), cx = cv.getContext("2d");
+  let W = 0, H = 0, DPR = 1;
+  // Phones and slower machines get a lighter canvas: lower resolution, fewer particles.
+  const small = innerWidth < 700;
+  const lowEnd = (navigator.hardwareConcurrency || 4) <= 4 || (navigator.deviceMemory || 8) <= 4;
+  function size() {
+    DPR = Math.min(small || lowEnd ? 1.25 : 2, window.devicePixelRatio || 1);
+    W = innerWidth; H = innerHeight;
+    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); cx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  size();
+  let resizeT; addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => { size(); tapeW = 0; scrollDirty = true; }, 120); });
+  const COLORS = ["#e5483d", "#f3b63f", "#79d2b8", "#f59bbf", "#f3f1ec"];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const flakes = [];
+  const flakeCount = reduced ? 0 : Math.round((small ? 18 : 38) * (lowEnd ? .65 : 1));
+  for (let i = 0; i < flakeCount; i++) flakes.push(makeFlake(true));
+  function makeFlake(anywhere) {
+    const r = Math.random();
+    const dotShare = W < 700 ? .8 : .62;
+    const kind = r < dotShare ? "dot" : r < dotShare + (1 - dotShare) * .4 ? "button" : r < dotShare + (1 - dotShare) * .75 ? "patch" : "star";
+    return { kind, x: rnd(0, W), y: anywhere ? rnd(-H, H) : rnd(-60, -10), s: kind === "dot" ? rnd(1.2, 2.8) : rnd(5, 9), vy: rnd(.25, .8), sway: rnd(0, Math.PI * 2), rot: rnd(0, 6.28), vr: rnd(-.02, .02), c: COLORS[(Math.random() * COLORS.length) | 0], a: kind === "dot" ? rnd(.25, .6) : rnd(.35, .7) };
+  }
+  const bits = [];
+  function burst(x, y, n = 36, power = 1) {
+    if (reduced) return;
+    for (let i = 0; i < n; i++) {
+      const ang = rnd(-Math.PI, 0) + rnd(-.4, .4), sp = rnd(3, 9) * power;
+      bits.push({ kind: ["patch", "button", "star", "patch"][i % 4], x, y, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 2, s: rnd(5, 10), rot: rnd(0, 6.28), vr: rnd(-.25, .25), c: COLORS[i % COLORS.length], life: 1 });
+    }
+  }
+  function burstFrom(el, n) { const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 3, n || 30, .8); }
+
+  function drawShape(p, alpha) {
+    cx.save(); cx.globalAlpha = alpha; cx.translate(p.x, p.y); cx.rotate(p.rot || 0);
+    if (p.kind === "dot") { cx.fillStyle = "#f3f1ec"; cx.beginPath(); cx.arc(0, 0, p.s, 0, 6.283); cx.fill(); }
+    else if (p.kind === "button") {
+      cx.fillStyle = p.c; cx.beginPath(); cx.arc(0, 0, p.s, 0, 6.283); cx.fill();
+      cx.fillStyle = "rgba(15,24,48,.75)"; const o = p.s * .32;
+      for (const [a, b] of [[-o, -o], [o, -o], [-o, o], [o, o]]) { cx.beginPath(); cx.arc(a, b, p.s * .14, 0, 6.283); cx.fill(); }
+    } else if (p.kind === "patch") {
+      const s = p.s * 1.3; cx.fillStyle = p.c; cx.fillRect(-s / 2, -s / 2, s, s);
+      cx.strokeStyle = "rgba(243,241,236,.85)"; cx.lineWidth = 1; cx.setLineDash([2, 2]); cx.strokeRect(-s / 2 + 2, -s / 2 + 2, s - 4, s - 4); cx.setLineDash([]);
+    } else {
+      cx.strokeStyle = p.c; cx.lineWidth = 1.6; cx.setLineDash([2.4, 2]); cx.beginPath();
+      for (let k = 0; k < 10; k++) { const rr = k % 2 ? p.s * .45 : p.s; const an = k * Math.PI / 5 - Math.PI / 2; k ? cx.lineTo(Math.cos(an) * rr, Math.sin(an) * rr) : cx.moveTo(Math.cos(an) * rr, Math.sin(an) * rr); }
+      cx.closePath(); cx.stroke(); cx.setLineDash([]);
+    }
+    cx.restore();
+  }
+
+  const trail = [];
+  if (finePointer && !reduced) addEventListener("pointermove", e => { trail.push({ x: e.clientX, y: e.clientY, t: performance.now() }); if (trail.length > 40) trail.shift(); }, { passive: true });
+
+  let running = true;
+  document.addEventListener("visibilitychange", () => { running = !document.hidden; if (running) requestAnimationFrame(frame); });
+
+  /* ---------- scroll: progress, header, swing springs, tape ---------- */
+  const progress = $("#progress"), top = $("#top"), mbar = $("#mbar");
+  let lastY = scrollY, vel = 0, tapeX = 0, tapeW = 0;
+  const swings = [];
+  function collectSwings() { swings.length = 0; $$("[data-swing]").forEach(el => swings.push({ el, k: parseFloat(el.dataset.swing) || 1, a: 0, v: 0, idle: true })); }
+  function kick(el, amount) { const s = swings.find(s => s.el === el); if (s) { s.v += amount * .12; s.idle = false; } }
+  const heroEl = $("#hero"), zap = $("#zapisy"), steps = $("#steps"), stepEls = $$(".step", steps);
+  const heroCta = $(".hero-cta"), finalSec = $(".final"), artEl = $("#hero-art");
+  const inView = r => r.top < innerHeight && r.bottom > 0;
+
+  // Scroll work runs once per animation frame (not on every scroll event) to keep scrolling smooth.
+  let scrollDirty = true, introDone = false;
+  function onScrollUi() {
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.setProperty("--p", max > 0 ? (y / max).toFixed(4) : 0);
+    top.classList.toggle("scrolled", y > 10);
+    const hr = heroEl.getBoundingClientRect();
+    top.classList.toggle("show-cta", hr.bottom < 80);
+    if (hr.bottom > 0) artEl.style.setProperty("--sy", Math.round(Math.max(0, -hr.top)));
+    // phone bar: always there, except when another sign-up button is already on screen
+    mbar.classList.toggle("on", introDone && !inView(heroCta.getBoundingClientRect()) && !inView(zap.getBoundingClientRect()) && !inView(finalSec.getBoundingClientRect()));
+    // booking thread fills as the steps pass 60% of the screen
+    const sr = steps.getBoundingClientRect();
+    if (sr.top < innerHeight && sr.bottom > 0 || steps.style.getPropertyValue("--sp") === "") {
+      const sp = Math.max(0, Math.min(1, (innerHeight * .6 - sr.top) / sr.height));
+      steps.style.setProperty("--sp", sp.toFixed(3));
+      stepEls.forEach(st => st.classList.toggle("lit", st.getBoundingClientRect().top < innerHeight * .6));
+    }
+  }
+  addEventListener("scroll", () => { scrollDirty = true; }, { passive: true });
+
+  // only animate the tape while it's on screen
+  let tapeVisible = true;
+  new IntersectionObserver(es => { tapeVisible = es[0].isIntersecting; }).observe($(".tape"));
+
+  function frame(now) {
+    if (!running) return;
+    // scroll velocity (smoothed)
+    const y = scrollY; const dy = y - lastY; lastY = y;
+    vel += (dy - vel) * .25;
+    if (scrollDirty) { scrollDirty = false; onScrollUi(); }
+
+    // springs: hanging things swing with scroll speed
+    if (!reduced) {
+      const impulse = Math.max(-4, Math.min(4, vel)) * .035;
+      for (const s of swings) {
+        if (Math.abs(impulse) > .01) s.idle = false;
+        if (s.idle) continue;
+        s.v += (-.035 * s.a - .07 * s.v) + impulse * s.k;
+        s.a = Math.max(-16, Math.min(16, s.a + s.v));
+        if (Math.abs(s.a) < .02 && Math.abs(s.v) < .01 && Math.abs(impulse) <= .01) { s.a = 0; s.v = 0; s.idle = true; }
+        s.el.style.transform = `rotate(${s.a.toFixed(2)}deg)`;
+      }
+    }
+
+    // tape marquee: base speed + scroll boost
+    if (!reduced && tapeVisible) {
+      if (!tapeW) tapeW = tape.scrollWidth / 2;
+      tapeX -= .6 + Math.min(14, Math.abs(vel) * .5);
+      if (tapeW && -tapeX > tapeW) tapeX += tapeW;
+      tape.style.transform = `translateX(${tapeX.toFixed(1)}px)`;
+    }
+
+    // canvas
+    cx.clearRect(0, 0, W, H);
+    for (const f of flakes) {
+      f.sway += .012; f.y += f.vy + Math.max(-1.5, Math.min(1.5, -vel * .04)); f.x += Math.sin(f.sway) * .45; f.rot += f.vr;
+      if (f.y > H + 20) Object.assign(f, makeFlake(false));
+      if (f.y < -80) f.y = H + 10;
+      if (f.x < -20) f.x = W + 10; else if (f.x > W + 20) f.x = -10;
+      drawShape(f, f.a);
+    }
+    for (let i = bits.length - 1; i >= 0; i--) {
+      const b = bits[i]; b.vy += .28; b.vx *= .985; b.x += b.vx; b.y += b.vy; b.rot += b.vr; b.life -= .012;
+      if (b.life <= 0 || b.y > H + 40) { bits.splice(i, 1); continue; }
+      drawShape(b, Math.min(1, b.life * 1.6));
+    }
+    if (trail.length > 1) {
+      const nowT = performance.now();
+      while (trail.length && nowT - trail[0].t > 420) trail.shift();
+      if (trail.length > 1) {
+        cx.lineCap = "round"; cx.lineJoin = "round";
+        for (let i = 1; i < trail.length; i++) {
+          const p0 = trail[i - 1], p1 = trail[i];
+          const age = (nowT - p1.t) / 420;
+          cx.strokeStyle = `rgba(229,72,61,${(1 - age) * .85})`;
+          cx.lineWidth = 2.2 * (1 - age) + .4;
+          cx.beginPath(); cx.moveTo(p0.x, p0.y); cx.lineTo(p1.x, p1.y); cx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* ---------- countdown ---------- */
+  const target = new Date(CONFIG.eventStart).getTime();
+  const cdEls = { d: $('[data-cd="d"]'), h: $('[data-cd="h"]'), m: $('[data-cd="m"]'), s: $('[data-cd="s"]') };
+  function tick() {
+    let diff = Math.max(0, target - Date.now());
+    if (diff <= 0) { $("#countdown").hidden = true; return; }
+    const d = Math.floor(diff / 864e5); diff -= d * 864e5;
+    const h = Math.floor(diff / 36e5); diff -= h * 36e5;
+    const m = Math.floor(diff / 6e4); diff -= m * 6e4;
+    const s = Math.floor(diff / 1e3);
+    for (const [k, v] of Object.entries({ d, h, m, s })) {
+      const txt = String(v).padStart(2, "0"), el = cdEls[k];
+      if (el.textContent !== txt) { el.textContent = txt; if (!reduced) { el.classList.remove("flip"); void el.offsetWidth; el.classList.add("flip"); } }
+    }
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* ---------- cut slider ---------- */
+  const cut = $("#cut"), range = $("#cut-range");
+  let touched = false;
+  function setCut(v) { cut.style.setProperty("--cut", v + "%"); }
+  setCut(range.value);
+  range.addEventListener("input", () => { touched = true; setCut(range.value); });
+  range.addEventListener("pointerdown", () => { touched = true; cut.classList.add("dragging"); });
+  addEventListener("pointerup", () => cut.classList.remove("dragging"));
+  range.addEventListener("keydown", () => { touched = true; });
+  function demoCut() {
+    if (reduced || touched) return;
+    const from = 90, to = 38, dur = 1500, t0 = performance.now();
+    cut.classList.add("dragging");
+    (function step(n) {
+      if (touched) { cut.classList.remove("dragging"); return; }
+      const p = Math.min(1, (n - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      const v = from + (to - from) * e; range.value = v; setCut(v);
+      if (p < 1) requestAnimationFrame(step); else cut.classList.remove("dragging");
+    })(t0);
+  }
+
+  /* ---------- hero pouch ---------- */
+  const pouchWrap = $("#hero-pouch");
+  $("#pouch-btn").addEventListener("click", () => {
+    const svg = pouchWrap.querySelector("svg");
+    svg.classList.remove("wiggle"); void svg.getBoundingClientRect(); svg.classList.add("wiggle");
+    const r = pouchWrap.getBoundingClientRect();
+    burst(r.left + r.width / 2, r.top + r.height * .3, 40, 1.1);
+    swings.forEach(s => { s.v += rnd(-1.2, 1.2); s.idle = false; });
+  });
+
+  /* ---------- hero parallax ---------- */
+  const art = $("#hero-art");
+  if (finePointer && !reduced) {
+    const layers = $$(".layer", art);
+    heroEl.addEventListener("pointermove", e => {
+      const r = art.getBoundingClientRect();
+      const px = (e.clientX - (r.left + r.width / 2)) / r.width, py = (e.clientY - (r.top + r.height / 2)) / r.height;
+      layers.forEach(l => { const d = parseFloat(l.dataset.depth) || 0; l.style.transform = `translate(${(px * d).toFixed(1)}px, ${(py * d).toFixed(1)}px)`; });
+    });
+    heroEl.addEventListener("pointerleave", () => layers.forEach(l => { l.style.transform = ""; }));
+
+    // cards tilt toward the pointer
+    $$(".card, .step-card").forEach(c => {
+      let raf = 0;
+      c.addEventListener("pointermove", e => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const r = c.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          c.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 7).toFixed(2)}deg) translateY(-4px)`;
+        });
+      });
+      c.addEventListener("pointerleave", () => { c.style.transform = ""; });
+    });
+
+    // big buttons lean toward the pointer
+    $$(".btn.big").forEach(b => {
+      b.addEventListener("pointermove", e => {
+        const r = b.getBoundingClientRect();
+        b.style.setProperty("--mx", ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px");
+        b.style.setProperty("--my", ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px");
+      });
+      b.addEventListener("pointerleave", () => { b.style.setProperty("--mx", "0px"); b.style.setProperty("--my", "0px"); });
+    });
+  }
+
+  /* ---------- reveals ---------- */
+  function setupReveals() {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        en.target.classList.remove("pre", "pre-words");
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    $$(".rv").forEach(el => {
+      if (el.closest(".hero")) return;
+      const r = el.getBoundingClientRect();
+      if (r.top > innerHeight * .95) {
+        el.classList.add("pre");
+        if (!reduced && el.matches("h2") && el.querySelector(".wd")) el.classList.add("pre-words");
+        io.observe(el);
+      }
+    });
+    const once = (el, fn, margin = "-15%") => {
+      const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { fn(); o.disconnect(); } }, { rootMargin: `0px 0px ${margin} 0px` });
+      o.observe(el);
+    };
+    once($("#line"), () => { const l = $("#line"); l.classList.add("hung"); setTimeout(() => swings.forEach(s => { if (s.el.closest(".peg")) { s.v += rnd(-1.4, 1.4); s.idle = false; } }), 700); if (reduced) l.classList.add("hung"); });
+    once(cut, () => setTimeout(demoCut, 350));
+    once($("#spots-n"), () => { const n = $("#spots-n"); n.classList.remove("bump"); void n.offsetWidth; n.classList.add("bump"); });
+    $$(".card").forEach(c => once(c, () => c.classList.add("in-view")));
+    once($(".final"), () => { const r = $("#final-pouches").getBoundingClientRect(); setTimeout(() => burst(r.left + r.width / 2, r.top + 20, 46, 1.2), 300); }, "-25%");
+  }
+
+  /* ---------- page start ---------- */
+  let started = false;
+  function startPage() {
+    if (started) return; started = true;
+    introDone = true; scrollDirty = true;
+    root.classList.remove("hero-wait");
+    requestAnimationFrame(() => heroEl.classList.add("in"));
+    collectSwings();
+    setupReveals();
+    onScrollUi();
+    setTimeout(() => { swings.forEach(s => { if (!s.el.closest(".peg")) { s.v += 1.4; s.idle = false; } }); }, 900);
+  }
+
+  /* ---------- intro ---------- */
+  const intro = $("#intro");
+  function finishIntro() {
+    try { sessionStorage.setItem("woreczki-intro", "1"); } catch (e) {}
+    root.classList.remove("intro-open"); root.classList.add("intro-seen");
+    intro.remove();
+    startPage();
+  }
+  if (root.classList.contains("intro-open") && intro) {
+    root.classList.add("hero-wait");
+    intro.classList.add("ready");
+    let left = false;
+    const leave = () => {
+      if (left) return; left = true;
+      intro.classList.add("leave");
+      setTimeout(finishIntro, 1250);
+      setTimeout(() => { root.classList.remove("hero-wait"); heroEl.classList.add("in"); }, 700);
+    };
+    const go = () => {
+      intro.classList.add("play");
+      setTimeout(() => {
+        const st = intro.querySelector(".stage").getBoundingClientRect();
+        burst(st.left + st.width / 2, st.top + st.height * .45, 60, 1.25);
+      }, 2350);
+      setTimeout(() => { const b = $("#intro-enter"); if (b && !left) b.focus({ preventScroll: true }); }, 3700);
+      // nobody has to wait: the intro opens by itself after it has played
+      setTimeout(() => { if (!left) leave(); }, 7500);
+    };
+    (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]) : Promise.resolve()).then(go);
+    $$("[data-enter]", intro).forEach(b => b.addEventListener("click", leave));
+    addEventListener("keydown", e => { if (!left && (e.key === "Escape" || e.key === "Enter")) { e.preventDefault(); leave(); } });
+  } else {
+    if (intro) intro.remove();
+    startPage();
+  }
+
+  renderText();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

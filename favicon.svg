@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <pattern id="g" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f3f1ec"/><rect width="6" height="3" fill="#e5483d" fill-opacity=".55"/><rect width="3" height="6" fill="#e5483d" fill-opacity=".55"/></pattern>
+    <clipPath id="b"><path d="M15 25C10 37 10 49 17 55Q32 61 47 55C54 49 54 37 49 25Z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#18253f"/>
+  <g clip-path="url(#b)">
+    <rect x="8" y="22" width="25" height="18" fill="url(#g)"/>
+    <rect x="33" y="22" width="24" height="18" fill="#f59bbf"/>
+    <rect x="8" y="40" width="22" height="22" fill="#f3b63f"/>
+    <rect x="30" y="40" width="27" height="22" fill="#3d5a8f"/>
+  </g>
+  <path d="M15 25Q11 16 17 11Q22 17 26 10Q32 16 32 10Q36 16 39 10Q43 17 47 11Q53 16 49 25Z" fill="#2e8a62"/>
+  <path d="M14 26Q32 32 50 26" stroke="#e5483d" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M32 29C26 21 20 25 23 30C25 33 29 32 32 29ZM32 29C38 21 44 25 41 30C39 33 35 32 32 29Z" fill="#e5483d" stroke="#b9342b" stroke-width="1"/>
+  <circle cx="32" cy="29.5" r="2.4" fill="#b9342b"/>
+</svg>
